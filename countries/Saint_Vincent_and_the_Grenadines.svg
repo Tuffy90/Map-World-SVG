@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="641.48 415.88 1.140000000000091 31.74" width="800" height="22274">
+  <!-- Soft background -->
+  <rect x="641.48" y="415.88" width="1.140000000000091" height="31.74" fill="#eef2f7" rx="0.017100000000001364"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M642.2 417.4l-0.1 0.1-0.5-0.3 0-0.4 0.2-0.3 0.2-0.5 0.4 0 0.1 0.4-0.1 0.8-0.2 0.2z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.004560000000000364" dy="0.006840000000000546" stdDeviation="0.007980000000000636" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="641.6" y="416" width="0.900000000000091" height="1.5"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M642.2 417.4l-0.1 0.1-0.5-0.3 0-0.4 0.2-0.3 0.2-0.5 0.4 0 0.1 0.4-0.1 0.8-0.2 0.2z" fill="none" stroke="#333" stroke-width="0.006" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="642.0500000000001" y="439.22"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.06840000000000546" font-weight="700" fill="#1a202c">Saint Vincent and the Grenadines</text>
+</svg>

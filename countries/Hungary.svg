@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1065.248 188.04799999999994 37.004000000000104 53.10400000000001" width="800" height="1148">
+  <!-- Soft background -->
+  <rect x="1065.248" y="188.04799999999994" width="37.004000000000104" height="53.10400000000001" fill="#eef2f7" rx="0.5550600000000016"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1096.2 191.9l3 1.7 0.5 1.7-2.9 1.3-1.9 4.2-2.6 4.3-3.9 1.2-3.2-0.3-3.7 1.6-1.8 1-4.3-1.2-4-2.7-1.6-0.8-1.2-2.1-0.8-0.1 1.3-4-1.1-1.4 2.8 0 0.2-2.6 2.7 1.7 1.9 0.6 4.1-0.7 0.3-1.3 1.9-0.2 2.3-0.9 0.6 0.4 2.3-0.8 1-1.5 1.6-0.4 5.5 1.9 1-0.6z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.14801600000000043" dy="0.22202400000000064" stdDeviation="0.25902800000000076" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAAD1BMVEXOKTlHcFD///91lHzaXmps4ZTEAAABRUlEQVR42u3QQREAIAwDsFrAAhawgH9NiOhrRyIhCQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8IFLJZuKQIECBQpEoECBAhEoUKBABAoUKBCBAgUKRKBAgQIRKFCgQAQKFCgQgQIFCkSgQIECEShQoECBCBQoUCACBQoUiECBAgUiUKBAgQgUKFAgAgUKFIhAgQIFIlCgQIEIFChQIAIFChSIQIECBQpEoECBAhEoUKBABAoUKBCBAmcEHipZVAQKFChQIAIFChSIQIECBSJQoECBCBQoUCACBQoUiECBAgUiUKBAgQgUKFAgAgUKFIhAgQIFCkSgQIECEShQoEAEChQoEIECBQpEoECBAhEoUKBABAoUKBCBAgUKRKBAgQIRKFCgQAQKFChQIAIFChSIQIECBSJQoECBCBQ4wgOAfPvH5cbdUAAAAABJRU5ErkJggg=="
+           x="1067.8" y="190.59999999999997" width="31.90000000000009" height="18"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1096.2 191.9l3 1.7 0.5 1.7-2.9 1.3-1.9 4.2-2.6 4.3-3.9 1.2-3.2-0.3-3.7 1.6-1.8 1-4.3-1.2-4-2.7-1.6-0.8-1.2-2.1-0.8-0.1 1.3-4-1.1-1.4 2.8 0 0.2-2.6 2.7 1.7 1.9 0.6 4.1-0.7 0.3-1.3 1.9-0.2 2.3-0.9 0.6 0.4 2.3-0.8 1-1.5 1.6-0.4 5.5 1.9 1-0.6z" fill="none" stroke="#333" stroke-width="0.12760000000000038" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1083.75" y="232.75199999999998"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="2.220240000000006" font-weight="700" fill="#1a202c">Hungary</text>
+</svg>

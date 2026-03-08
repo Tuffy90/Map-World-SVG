@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1014.064 180.964 3.3719999999999297 34.871999999999986" width="800" height="8273">
+  <!-- Soft background -->
+  <rect x="1014.064" y="180.964" width="3.3719999999999297" height="34.871999999999986" fill="#eef2f7" rx="0.050579999999998945"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1016.9 185.4l-1.4 0.1-1.1-0.5 0.4-3.5 1.3-0.2 1 1.4-0.2 2.7z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.013487999999999719" dy="0.02023199999999958" stdDeviation="0.023603999999999507" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGAAgMAAABASzstAAAACVBMVEUAod7tKTn////17qLaAAAA1UlEQVR42u3OQQ0AAAgEIEta0pSGuI9zkIDq40pQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFAwDs5xgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgnkQAAAAAAAAAAAAAAAAAAAAAAAAAHhvATIitKLJCCYVAAAAAElFTkSuQmCC"
+           x="1014.4" y="181.3" width="2.699999999999932" height="4.199999999999989"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1016.9 185.4l-1.4 0.1-1.1-0.5 0.4-3.5 1.3-0.2 1 1.4-0.2 2.7z" fill="none" stroke="#333" stroke-width="0.016799999999999954" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1015.75" y="207.436"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.20231999999999578" font-weight="700" fill="#1a202c">Luxembourg</text>
+</svg>

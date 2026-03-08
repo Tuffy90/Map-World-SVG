@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="890.248 411.34799999999996 19.603999999999974 37.504000000000005" width="800" height="1530">
+  <!-- Soft background -->
+  <rect x="890.248" y="411.34799999999996" width="19.603999999999974" height="37.504000000000005" fill="#eef2f7" rx="0.2940599999999996"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M891.6 417.4l0.8-2.9 6.1-0.1 1.3-1.6 1.8-0.1 2.2 1.6 1.7 0 1.9-1 1.1 1.8-2.5 1.5-2.4-0.2-2.4-1.3-2.1 1.5-1 0-1.4 0.9-5.1-0.1z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.0784159999999999" dy="0.11762399999999985" stdDeviation="0.13722799999999982" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGrBAMAAACiYDt4AAAAFVBMVEU6dyjOESb///8MHIzN3cnzw8gNHYyEJUCKAAAB1klEQVR42u3dAQ3AIBAEwbeAhVogQUEtVAH+PSDiAmnTWQljYKspqhAABAgQoAACBAhQAAECBCiAAAECFECAAAEKIECAAAUQIECAAggQIEABBAgQoAACBAhQAAECBAhQAAECBCiAAAECFECAAAEKIECAAAUQIECAAggQIEABBAgQoAACBAhQAAECBCiAAAECBIgAIECAAAUQIECAAggQIEABBAgQoAACBAhQAAECBCiAAAECFECAAAEKIECAAAUQIECAAggQIECAAggQIEABBAgQoAAeBnwUVZeiAAIECBCgAAIECFAAAQIEKIAAAQIUQIAAAQrgdsDZFTQAAgQIEKAAAgQIUAABAgQogAABAhRAgAABCiBAgAAFECBAgAIIECBAAQQIEKAAAgQIUAABAgQIUAABAgQogAABAhRAgAABCiBAgAAFECBAgAIIECBAAQQIEKAAAgQIUAABAgQogAABAgQIECBAgAAFECDAnwI6BBs0AwQIUAABAgQogAABAhRAgAABCiBAgAAFEODLAW9FlSRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJ0qdaQ1/pc40M/pgAAAAASUVORK5CYII="
+           x="891.6" y="412.69999999999993" width="16.899999999999977" height="4.800000000000011"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M891.6 417.4l0.8-2.9 6.1-0.1 1.3-1.6 1.8-0.1 2.2 1.6 1.7 0 1.9-1 1.1 1.8-2.5 1.5-2.4-0.2-2.4-1.3-2.1 1.5-1 0-1.4 0.9-5.1-0.1z" fill="none" stroke="#333" stroke-width="0.06759999999999991" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="900.05" y="440.45199999999994"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.1762399999999984" font-weight="700" fill="#1a202c">The Gambia</text>
+</svg>

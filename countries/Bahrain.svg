@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1263.768 333.06800000000004 1.4639999999999873 33.363999999999905" width="800" height="18232">
+  <!-- Soft background -->
+  <rect x="1263.768" y="333.06800000000004" width="1.4639999999999873" height="33.363999999999905" fill="#eef2f7" rx="0.02195999999999981"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1264.1 333.3l0.3 0.1 0.2-0.1 0.4 0.7-0.1 0.2 0.1 0.9 0 0.7-0.2 0.4-0.1-0.4-0.6-0.8 0.1-0.4-0.2-0.7 0-0.4 0.1-0.2z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.00585599999999995" dy="0.008783999999999924" stdDeviation="0.010247999999999912" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="1264" y="333.3" width="1" height="2.8999999999999204"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1264.1 333.3l0.3 0.1 0.2-0.1 0.4 0.7-0.1 0.2 0.1 0.9 0 0.7-0.2 0.4-0.1-0.4-0.6-0.8 0.1-0.4-0.2-0.7 0-0.4 0.1-0.2z" fill="none" stroke="#333" stroke-width="0.011599999999999682" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1264.5" y="358.0319999999999"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.08783999999999924" font-weight="700" fill="#1a202c">Bahrain</text>
+</svg>

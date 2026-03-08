@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="952.052 401.35200000000003 49.99600000000002 72.19599999999996" width="800" height="1155">
+  <!-- Soft background -->
+  <rect x="952.052" y="401.35200000000003" width="49.99600000000002" height="72.19599999999996" fill="#eef2f7" rx="0.7499400000000003"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M988.5 406l-0.5 3.1 0.8 2.9 3.1 4.2 0.2 3.1 6.5 1.5-0.1 4.4-1.2 1.9-2.8 0.6-1.1 2.8-2 0.7-4.9-0.1-2.6-0.5-1.8 1-2.5-0.5-9.8 0.3-0.2 3.7 0.8 4.8-3.9-1.6-2.6 0.2-2 1.6-2.5-1.3-1-2.2-2.5-1.4-0.4-3.7 1.6-2.7-0.2-2.2 4.5-5.3 0.9-4.4 1.5-1.6 2.7 0.9 2.4-1.3 0.8-1.7 4.3-2.8 1.1-2 5.3-2.7 3.1-0.9 1.4 1.2 3.6 0z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.1999840000000001" dy="0.29997600000000013" stdDeviation="0.34997200000000017" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGrBAMAAACiYDt4AAAAGFBMVEUAnknvKy380RZ4Yzr1hSBesTWxwiTzWyVLnyOYAAAEKklEQVR42u3ZQWrbUBSG0RBI5jEGTeuH7CygK7ApdGq6ApMd2GT/tCGExLElPeeW6qo+Z9hkUD78/D8pNw+E3EggoIACCoiAAgooIAIKKKCACCiggAIioIACCoiAAgooIAIKKKCACCiggAIioIACCoiAAgooIAIKKKCAAiKggAIKiIACCiggAgoooIAIKKCAAiKggAIKiIACCiggAgoooIAIKKCAAiKggAIKiIACCiiggBIIKKCAAiKggAIKiIACCiggAgoooIAIKKCAAiKggAIKiIACCiggAgoooIAIKKCAAiKggAIKiIACCiiggAgooIACIqCAAgqIgAIe2QsYMl8LGDJbCCjgmA6PAoZsWgFDShEwoillL2DkFlPKWsDICJeyEDAywqU8ChgZ4VJaAUMjnH2GcwdsXgLuBYyMcPYZzh1w9hJwIWBkhLPPcO6Am5eArYChEU4+w6kDNq8B9wJGRjj5DKcOOHsNuBAwMsLJZzh1wM1rwFbA0AjnnuHMAZu3gHsBIyOce4YzB5y9BVwIKOCII5x7hjMHLGUCMyzg/xtw/h5wLaCAI45w6hlOHHDzHrAVUMAxRzjzDOcNOP8YcC2ggCOOcOYZzhvw8DHgo4CREc48w3kDljKJGU4bsDkOuBcwMsKJZzhtwNlxwIWAkRFOPMNpA26OA7YCnvX8o0v5pPMXf151wKaE7a/7CD9H+y2u+wiffNddqn249oDNpA9whhWeR/qNf79OcI05fL1fgtthgoCBQ+weGDvEawFDhzjF412OR7nNJG8wiQLOp3qA07xMOEz0AOd5G7OZ5gHOE7CZ3CNIsoCf30Bnf4eQL+BlhzjP+9U8AZspHuBUr/TnU7vBZAtYf4gz/YEk1R+VpneAkwWcT+4A/wn4PZOqQ9ym+i/f5PI03G91Q7f74YA7lfr8Guq31Ch0iB3gIXf9AbcKDbnt6/dNn9AhdoCDh9gBrtIdUBufwHEv0y7RwRk2wsGHEY8hrjGjjrAZDj/LmeHQCJthz8LjjrAZDo6wGY6OsBkWcNwRNsPBETbDAo47wmZYwH/9JLy7N8ORgMuTJxMzfNGGbE8uhgJeEnB3ejM0wxe8Slh2/xsVD3Krc8tshusD7s4+3mlUO8LL8wd7q1Ldq4RVx/XaDFeO8Lbjk2mG60Z42VXWDFc9Ca/qf8K5Ed52z4tKFSO869kXMzw8wqu+422Gh0d42/fxNMODI7zr/Xya4aERXvb3NcNDI/z1nxvhgZG4N8PDI7wc/JI0w30jvBr+ljTDfZ+v3fCH1Az3fLyWFZHNcPfIrqoqK9U5wtu/9VtXOsJV+3prhrvKVH65PZnhjn2oPJp3Zvi86pN5pxUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAT8BtrbyOIrV8cgwAAAABJRU5ErkJggg=="
+           x="955.5" y="404.8" width="43.10000000000002" height="35.299999999999955"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M988.5 406l-0.5 3.1 0.8 2.9 3.1 4.2 0.2 3.1 6.5 1.5-0.1 4.4-1.2 1.9-2.8 0.6-1.1 2.8-2 0.7-4.9-0.1-2.6-0.5-1.8 1-2.5-0.5-9.8 0.3-0.2 3.7 0.8 4.8-3.9-1.6-2.6 0.2-2 1.6-2.5-1.3-1-2.2-2.5-1.4-0.4-3.7 1.6-2.7-0.2-2.2 4.5-5.3 0.9-4.4 1.5-1.6 2.7 0.9 2.4-1.3 0.8-1.7 4.3-2.8 1.1-2 5.3-2.7 3.1-0.9 1.4 1.2 3.6 0z" fill="none" stroke="#333" stroke-width="0.17240000000000008" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="977.05" y="465.14799999999997"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="2.999760000000001" font-weight="700" fill="#1a202c">Burkina Faso</text>
+</svg>

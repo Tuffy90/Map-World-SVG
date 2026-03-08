@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="591.7959999999999 420.596 1.2080000000000017 31.508000000000013" width="800" height="20866">
+  <!-- Soft background -->
+  <rect x="591.7959999999999" y="420.596" width="1.2080000000000017" height="31.508000000000013" fill="#eef2f7" rx="0.018120000000000025"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M592.9 422l-0.5-0.2-0.5-0.5 0.1-0.6 0.2 0.3 0.4 0.4 0.3 0.5 0 0.1z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.004832000000000007" dy="0.0072480000000000105" stdDeviation="0.008456000000000012" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGrBAMAAACiYDt4AAAAJ1BMVEVBj97/0QDvM0D////QwDegsG5xoKf5tbnt5+/1eIFrqOaUwO282PTd3XmxAAAEdUlEQVR42u3dMW5cZRQFYEtpIpOGLVwXtjuUW3gCLtkCW2ABcUO6KFNABJVd2CVSSiiQaBCiQHIHm6IYj/1sY3vef7AU4e8rk+7Iz+fOycxkawsAAAAAAAAArvwogsxfIsgciiCyvZBB5EX7JRh53r8IIfGh3woh8Wt/LoTEsr8QQqJbDSc+6W4pRFdMq+HEs+7+UwxJCXd/JoZx593umKyEu80J47a7j9RwVsKnbU5IpoTed8dEU8JBtTkhuWJe1VINJ1PCyzoyJyQl/K52zAnJlPC69twxSQkf164aDqaERdW+OSEo4YOqMicEU8Krqjpyx4xPCS+r6sScMH7FvK6qHTU8PiUcV9WuOWG4hLtKDWdTQlWZE5IpoarMCVkJV52YE8anhFWA5oThKaGqzAnJlFCrO8acMDoluGPSKaHMCdmUUFVW/eyKMSdEU0KZE7IpocwJ2ZSghtMpwZwQl7A5YcjysoTNCdGUYE4IpwRzwvCUcJmfOSGZEtwx6ZSwqmFzQnDFmBPm+6MnV0zVSS98+8QMPy17WsJVO9196PXwpifgb919NSVc1HB3/y2bTfy87O6eXjFV+6s/WvwungcP6PNVVgfTH8Cq04tUv/ccP1ge3d39pm7YP7v4IVQmD5VHd397XLftH63+8tCLkvvLoxdv6t+tn2Nlcm95vK877X+jTGaWx027yuTe8rjz6Z08x8pkZnkok7g8lMlG5bFpfMpkpDyUSVwed5RJP+kymVUeyuTuAL8bCXBdJU+7jdfjweyfwcseeer34Pb50G/B9W9Ar0iunuMZPbzu4ENnzPSQ3vQSXD+9Dulbx+BGz/G6PH7w9E5fjmxaJuvjxYuQsRfEp57epEx2nX4bHYXvnX6PcRQ6/aJXx175Zkfhme1l9lFYt94b4/SbdRROH+I9p9/85/jdjbe3Of1mlcmtN1h6eue5+RZfH1Wa6cO1N5n7zPpsz6Y17GMO872Y1rAP2gxcg9N3mfvI+oDrHzb0pQmzLSc17HM2A6af9fJJr6E7ZjEp4bcCmev5tS+dUMLJHbPna09GBoWrGvb/EQzeMb766T+aE0wJ4ZxgSsjmBFNCWMO+eyycE0wJ4ZyghMM5wZQQzgmmhGxOMCWEc4IpIajhY1NCPieYEsI5wRUTzgm+QDWcE0wJ2ZxgSgjnBFNCOCeYEsI5QQmHNWxKCOcEU0I2J5gSwjnBWwPDGj5zxWRzwtKUkFh2K+HsjmlTQlbDpoR0TjAlhHOCEg7vGFNCOCeYEsIadsWEc4ISDmtYCUeemxLSGnbFRLZNCSElHPJNOyG/AgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOD/72siW58SEaAABShAASJAAQpQgAhQgAIUIAIUoAAFiAAFKEABIsBHD/ArIt5ZAAAAAAAAAHzs/NO4dyYIUIACRIACFKAAEaAABShABChAAQoQAQpQgAJEgAL8yAP8koh/GAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAeyT+S/R3NT0oNqAAAAABJRU5ErkJggg=="
+           x="591.9" y="420.7" width="1" height="1.3000000000000114"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M592.9 422l-0.5-0.2-0.5-0.5 0.1-0.6 0.2 0.3 0.4 0.4 0.3 0.5 0 0.1z" fill="none" stroke="#333" stroke-width="0.005200000000000046" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="592.4" y="443.704"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.0724800000000001" font-weight="700" fill="#1a202c">Aruba</text>
+</svg>

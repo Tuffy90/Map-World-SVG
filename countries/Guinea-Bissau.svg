@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="891.0559999999999 419.356 19.488000000000078 42.888000000000055" width="800" height="1761">
+  <!-- Soft background -->
+  <rect x="891.0559999999999" y="419.356" width="19.488000000000078" height="42.888000000000055" fill="#eef2f7" rx="0.29232000000000113"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M909.2 421l-0.1 2.2-0.6 0.7 0.4 2.1-0.9 0.8-1.2 0.1-1.5 1-1.7-0.1-2.6 3.1-2.9-2.6-2.4-0.5-1.3-1.8 0.1-1-1.7-1.3-0.4-1.4 3-1 1.9 0.2 1.5-0.8 10.4 0.3z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.07795200000000031" dy="0.11692800000000046" stdDeviation="0.13641600000000054" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAAFVBMVEXOESYAnkn80RYCAABrCBNFbjztkBpfj2WBAAADdElEQVR42u3dQW7bMBAFUAFyu+8VegIC5AEIqPc/U9G0SOVakqmZ1IvozVLePejz02SMTNPL5uv3zzgTQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAe5MB5gDLABTgLcGMAdYAaYAZ4BZwA4wA7jUAjADWAFmARvABOCt1gowATgDzAN2gHHApYZaBODfDgGYBmwAw4C/SjjSIgBXHQIwDdgBRgGXGmsRgKsOAZgGbACDgL9LONAiANcdAjAN2AHGABeAHwNYAMYA//idr2GAdyUMMAtYAYYA53fADjACuAD8KMACMAL47ne6RQDedwjALGAFGACcV4Ad4BPAH4+zrADb48cd4N7rNjYA9/Yseb9rroHn/Jo18Kh0n48SyYW4A0wJNtuYVIibfWBuL9MBpkJcfBNJhbj5KpcLcQeYCnFxmJAKcXMakxN0nJULcQd44iokGOCrA96yAZ6mL98+4wSuM2MBvjzglNnBADwI8QQwcCEXuZq7PODmMnji7zsAzpkAA9wG7ABF+GWAFeDHAzaAuY0gwOxOGqCN9KsAF4D/A7AAzB3HNIC50xiAjrNeBDgnD6QvD7jukAVgCrBNjvTPA971RuQHSxcHvN2HdgYYBiz/JBrguRJu0V+uu1i/b93ZxXoIsBw8Afi8hNvjqgjwDGB/XBYbwPES7luxBjhcwm3ztQQ4DLj9XnaAgyXctx8XgGMd0naeAxwE3CuXBnCohPtutgGOdEjbfzcBjgAevJwd4PMS7ge4BeDTDinRDwG+zWHRDv6rzSsD3o5XuRngKwYgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAQIECBDg6PwEd/fdUcR4PpQAAAAASUVORK5CYII="
+           x="892.4" y="420.7" width="16.800000000000068" height="10.200000000000045"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M909.2 421l-0.1 2.2-0.6 0.7 0.4 2.1-0.9 0.8-1.2 0.1-1.5 1-1.7-0.1-2.6 3.1-2.9-2.6-2.4-0.5-1.3-1.8 0.1-1-1.7-1.3-0.4-1.4 3-1 1.9 0.2 1.5-0.8 10.4 0.3z" fill="none" stroke="#333" stroke-width="0.06720000000000027" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="900.8" y="453.84400000000005"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.1692800000000045" font-weight="700" fill="#1a202c">Guinea-Bissau</text>
+</svg>

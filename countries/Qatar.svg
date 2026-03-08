@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1265.2 333.4 6.499999999999863 41.6" width="800" height="5120">
+  <!-- Soft background -->
+  <rect x="1265.2" y="333.4" width="6.499999999999863" height="41.6" fill="#eef2f7" rx="0.09749999999999795"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1270.1 343.7l-1.5 0.5-1.8-1.3-0.8-4.7 1.1-3.3 1.5-0.7 1.8 2 0.5 3.7-0.8 3.8z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.025999999999999454" dy="0.03899999999999918" stdDeviation="0.04549999999999904" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAD7BAMAAAAImTg7AAAAHlBMVEX///+KFTijRmLBgZT27fDPn67dusSUKEiyZHvp0tnurQOLAAADwElEQVR42u3dsW0jQRSD4Q0EAwq3BLWgxBVYBVxyzp04VQmOtgBD/V4PN/BQQ39Twg9pyMfH3d22Hz3fl738bD98Th8XAAcRvt8BHDvnK4CD5/YK4OB5OwAkyFmA2+njDuCgmhQK8jb39AnyNvvcDgAHz+MAcPA0jXcRgNvp8w4ggDmA3/7CRCRnY8pyBUbaKCdMAFCcJVAV6TcDtFSy1swB7JTeeQBVOwBM34G6MUQkb2OaEc4x0i9XAEdnkSuApuF0Hvi4AMjThCP9on1mBmCfpwmsNbvSrchivcnTZKod29sFQBF/DGDVJRhoZnXJ8HR8bV5asW0lgI15Ave3CsDW7TrpXQFg82PrgtSnB1hbbJsD8OW67wD+//mz7wAyL9E7sLicOkuFHweAtpnhSaRvmzl9Fj6/A8gRpvPA2wHgqCB/AUiQswDrksHEWvgdQIKcBbhttwuAEoYYQN0YMpwDqBujGxMEqBujG5MDqBtDenMAdWN0Y4IAdWMEL0GAujHMS/oOvF0BpCJpH1i4zZw9ifQ66Xk54B1A43A4D6z0NBbCa0X6fZ5m/laurDKd2AtXbZYixYSmgDXUjTlfAPQLjAF8uAMZmRjAOis9WTv6In7FtnUAdmaCpHcNgL17EdL7/ABrn3SdA7D8axg76X1ugH/3HUC/wOwd+OkOpMJ8oEnELGwWJsjyQIn0rwdoJ0KQ8wDthTUT4gB1Y/wC3YFUmA8E0CRiFpbGyAMBlEiT3icHaCtHeoMANRN0Y/wCF78DdWOoMB9oEjELm4UJsjxQIg2gnQhBzgO0F9ZMiAPUjfELjAL07qwxCaHCTEwM4M0bLIek1ztURQkxgN4jLQsMAvQufc4lB9D3RDiXJEDfVBLhx0XEd+VE+HEf6NuaBuF8mOD7wix1PlD1jXX7pDTAvlwwsBTuEuRILeEK4KggvwI4qMcXAEU0KYBdD97MF+GyR79m86vLZSY3s76MciPmpTGbJr2LAKx95pX0rgCwL8SaCvChG0N6YwB1Y3Rjwn9h3RiruLyN0Y3RjYmPcroxDE0+ztKNIcj5SF83RjcmDFA3hiDnAerG6MaEAd50Y1yBMYDnsqlYtWgpgIWx1tRqUWMqKElYBGDtqxM4lwUAnps/aiN9eXKAp/YvskigAfQXBpCIcIFPbqSLIvzUKFdbcrNTXyfO6nwPrTh/rUi/T5DnrzQPAEeT/QNAu6UswKbtJoArAvz2FyYiORtTlisw0isBPBnlhAniLIHqr4z0dWNIbwygtabFehBgf7XjH+h1Z/MGOIHYAAAAAElFTkSuQmCC"
+           x="1266" y="334.2" width="4.899999999999864" height="10"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1270.1 343.7l-1.5 0.5-1.8-1.3-0.8-4.7 1.1-3.3 1.5-0.7 1.8 2 0.5 3.7-0.8 3.8z" fill="none" stroke="#333" stroke-width="0.04" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1268.4499999999998" y="366.6"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.3899999999999918" font-weight="700" fill="#1a202c">Qatar</text>
+</svg>

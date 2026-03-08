@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1932.676 504.976 0.34799999999995634 30.348000000000013" width="800" height="69766">
+  <!-- Soft background -->
+  <rect x="1932.676" y="504.976" width="0.34799999999995634" height="30.348000000000013" fill="#eef2f7" rx="0.005219999999999345"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1933 505.3l-0.2 0-0.1-0.3 0.3 0 0 0.3z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.0013919999999998255" dy="0.002087999999999738" stdDeviation="0.0024359999999996945" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAAGFBMVEUBIWn/xyz///9BS1o6U4tvgarW2+ejr8nYcuGmAAAESklEQVR42u3dwU7bWBgFYAs5YT1vEP2C5AHmBaxIDNsItWWLolZsUUR5/i5ix9fgONdcZlHp+zZQlkfH9nHipFUFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAX+JfilT/UESAAhSgAAWIAAUoQAEiQAEKUIAIUIACFCACFKAABYgABShAATIVoIczCh/t+GJ143GjItcvMiiyfJJBkauVDIpsb2RQ5LCRQZH9WgZzLdLlEpFump10ciSnvToiiXMrm7zDts/sOqIfgrXDOc9DX8FlRD8Et7eyyZsu/WF7FbHqD2eTJnM890ltI/3dqM68/411V8FDxKa/nrgvztwxET+760lEd+X4L8KKydSnFnEagvvBJGRyx3TX3jqiG4LLPlUu7pgurOuI7sy3j7Bi8ndMW8FlpL9ZMfk7pq3gVUQ7BPcRVsyMHdMWbxtt8Zb9sUzWjjlW8BBxPPXtI6yYWTvmWLh9m+R1JHuGrB0TsWmDjLaJVsysHRMRL/UxwOZYQCtm3o6J2CyOAe4OEVbMRd+b4Y6JiLfjj+fjj2TF1N/lNbJdfg93zHv9inm0aMYcYv0t3THvdSvmbh/e6zw3nze7ZMe802Z7MKnPVzAinpvTjhlaV1VV1W/twOHcDUjE76bbMQO3VVU/Dg9mRudfrF/bHTNwU93vwyDMqWDEZqyBh/dXE85VcJoCZlRwSiOnS/dwk9zRTakV8P+uoAIWVlAByyqogIUVVMCyCipgWQXXCphheT7An9Ipq6ACZrjfTxzCr/IpiC8i+lf9GXO3v3wrJ8Ki+ERYHF9ExEaEH+I7xCwiHFjMjC+Sd0D5TAFV8GOEb3PiexZfSYTiK4pQfFNXk4sRPrt2lEQovpwIz+cnvhwTrwd6rC3H1MtZ0ikqYPoFCnyigCpYWkAVLCygCpYWUAUvqC++qqqCZQVUwcICejph0jbn1RiPJ5wv4CmkkReoNyqYXcDnZqSKq/rNI1pZBdzszn1SqXvnRAUnCnh813zsEK6q7s1jFTxfwPYzw+c/rfmoguc8RPxq3l9NPj7bVv9QwVGL5PX66U+sLw5emh7x49uHG5L14EdyC3L3S145e+b++OPVevnE6TAibrqvPdn6lOZMxxXTdF+8U4cP+s/THbLdd2dtfXfWJ25JmraJm+QPZLnurhkP3blv613hOZZd305fwFh7KXXuirk5Jfk0+BOZK6Y5Hcsv3WnRjpmxYm7a27vTE0UPdsysFbPrL8fNKUvJZK+Y7mhNvkv/wY6ZsWJ2/cHcHbgLOyZ/xdwml5Pkdzsmd8XskkGzqk4VtGMyV8xtOqmfxv7O5IrZpafD/sS3sGPyJDktBg+WH2STtWJeBosmvTzbMVkBpv8Y/t+aApx/PnTe+7IrMp/ahCsZlN2VuPsovC92/1tm4SGOL9w0AAAAAAAAAAAAAAAA8Lf4A1YAFeotLrbWAAAAAElFTkSuQmCC"
+           x="1932.7" y="505" width="0.2999999999999545" height="0.30000000000001137"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1933 505.3l-0.2 0-0.1-0.3 0.3 0 0 0.3z" fill="none" stroke="#333" stroke-width="0.0012000000000000454" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1932.85" y="526.924"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.02087999999999738" font-weight="700" fill="#1a202c">Nauru</text>
+</svg>

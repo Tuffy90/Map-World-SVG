@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1175.284 260.18399999999997 37.932000000000315 66.83200000000001" width="800" height="1410">
+  <!-- Soft background -->
+  <rect x="1175.284" y="260.18399999999997" width="37.932000000000315" height="66.83200000000001" fill="#eef2f7" rx="0.5689800000000047"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1195 287.5l-9.7 6.9-6.3-2.6-0.1 0 0.6-1-0.4-2.6 0.9-3.5 2.7-2.5-1.2-2.5-2.5-0.3-1.1-4.9 1-2.7 1.3-1.4 1.2-1.4-0.2-3.5 1.9 1.2 5.6-1.8 3 1.2 4.4 0 5.7-2.4 2.9 0.1 5.9-1-2.1 4-2.7 1.6 1.2 4.7-1 7.7-11 6.7z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.15172800000000125" dy="0.2275920000000019" stdDeviation="0.2655240000000022" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="1177.9" y="262.8" width="32.70000000000027" height="31.599999999999966"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1195 287.5l-9.7 6.9-6.3-2.6-0.1 0 0.6-1-0.4-2.6 0.9-3.5 2.7-2.5-1.2-2.5-2.5-0.3-1.1-4.9 1-2.7 1.3-1.4 1.2-1.4-0.2-3.5 1.9 1.2 5.6-1.8 3 1.2 4.4 0 5.7-2.4 2.9 0.1 5.9-1-2.1 4-2.7 1.6 1.2 4.7-1 7.7-11 6.7z" fill="none" stroke="#333" stroke-width="0.13080000000000108" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1194.2500000000002" y="318.61600000000004"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="2.275920000000019" font-weight="700" fill="#1a202c">Syria</text>
+</svg>

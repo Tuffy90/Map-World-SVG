@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1754.42 428.82 166.46 80.66" width="800" height="388">
+  <!-- Soft background -->
+  <rect x="1754.42" y="428.82" width="166.46" height="80.66" fill="#eef2f7" rx="2.4969"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M 1909.4 467.7 1909.2 468 1908.7 467.9 1908.7 467.7 1909.2 467.3 1909.4 467.7 Z"/>
+        <path d="M 1881.2 457.1 1881.6 457.1 1881.9 457.3 1882 457.7 1881.8 457.8 1881.9 458 1881.8 458.2 1881.2 458.2 1881 458 1881 457.8 1880.8 457.5 1880.8 457.2 1881.2 457.1 Z"/>
+        <path d="M 1766.5 440.5 1766.6 440.8 1766.3 440.8 1766 441.3 1765.9 441.2 1766.2 440.4 1766.6 440.3 1766.5 440.5 Z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.6658400000000001" dy="0.9987600000000001" stdDeviation="1.1652200000000001" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFRBAMAAAAWaQEHAAAAD1BMVEV1st3///+42O6Tw+Xk8PlPvO1hAAAFEElEQVR42u3dXXLaPBQG4IK9gIqygHiSBUCmC8C0+1/Td5HS8ON8g31sdTg8z2UuovEZiVcSRvr2DQAAAAAAAAAAAACeSbNTg5D2oAYhq+9qELL/oQYh3UYNQvqtGoRCuBQxHLEu5UUVIrOYUsxjQiFcihgOhXApYjgUwqWI4VgIi+FgCIvhYAiL4WAIi+FgCIvhYAiL4YhSSilFHUIhLIaDISyGp1t9FNCufiiExfCkon1FMe+bunxla2F8b/QOE8j3rt+GWdXFBrE1SXAQG8B3+jlcv18qExrEZjD3awzg+QexARxbkBjAwUFsCTJSe1m/g4qEBrEBHJxOS2AFrG51XkCb0uPtbcMIkX/qchqjHsGZtHl0KITFcDCErUQmh/CmE8OhEN41Ynia/jRyW98nTQ/hzWdfFMNTQnj3WUsxPM756+VeNZ8YwpvzQBHDo0P480WiphfDE0L4cDGgxfDYrYTNVYdUk3EhfPkmYNOL4ZEh/HJdUTE8aivhJnT3dvXHeLtdmhxVZYSBD7y1qgAAAAAAAAAAAAAAAACVNeme6LVuc+/pCtjV7YD5TgjoDjVbaxMWcJO3tTqPVPPsoaZkLGDFMdymLOAmaWPVnqneuRvrkrOA1S60WCUtYLXDh/qkBaw1htclawErncC2T1vAi/Ov1r/n++e/L/p2yVvAs6ng25wXDKzK8XwSmLeAfx/rvZ/1VNSmlO3rcEu5CvinaM3b3I/YlVKOu1MxExfwcOp+Mx+K2pZy6oRt6gJu/nS/2e9n+Pifx91ZQykLWHbvy1yxcrq+5TXtyefdshc9rtPf49ctfFVw/2QFnH1Rsn+yAs6+LF4/VwE3D9jAP3Wauyx4T9zVjbrHVNc/vPfL39V6fR/s9jVt91togN1cSZylE77f3ph+WKKd9qaZFJ3wtvstds3eQEOP3wkHut9iO9P7gaYevBM2XRnyskxr68HGNg/cCZt+8JEWu9liuLXtTg+M9MAH/xj0GSiFzQOtRJ58JWItvEAnPCw+go/ZLuPslt3Rv97TtyMdnAT6TiQ4CfStXGwE+144uozzZsLEEZz9zYQK78b03s6aOgl8hrezvB8YK6A3VIMFPBu23pGeUsCLiYe39EcX0O9EggV8qdNU2l8q+a1csIA/arWV9dea1bY4k/5e2C/Wg890qNfYqji1I7gycW7MI7VW55EONVvLeHJR3ebyFdDpbUGVv+fOd34gAAAAAAAAAAAAAAAAMNrL7Z/WqjLC281fmqOqjLC6OaBi/11VRmivz5hZ1zwxIIH11R0MTV/r1J4kmquDS/al7FRljP7ioKi24rFHSXTnF6k0Kc9yWtbFCWwVT35LFMOf5zW2i92gkTqG/96G9HEzkxAeHcOnQdwtdYFG+hj+GLjtUtc/5I/hUkrZpT2ZvEYMl1I23aIXgWXeTlj8QuJniOHF7/JLH8NL3mKVXZ3rOPPHsBAOxrAQniWGhXAwhoWwAgqRB9NWuFD3iebRZtKhAWwQj/bz9rbvX6oSGMAG8Tj9UAFtSkcGsEE8dQptOj3TADaI77YvX7IpExnABvF9M5j+/wq4NZcZvQS55E3pCcW0iptqZTs6prWVNUsgi97JfCc8x5rE+iMYw0I4uKqzfgvGsBAOxrAQDiyMbeXHY1gIB2NYCAdjWAgHY1gIB2NYCAdjWAjHYlgIB2NYCAdjWAjHrOznB2PYLCZYQCEMAAAAAAAAAAAAwHP5Dz0K3i0+9FgWAAAAAElFTkSuQmCC"
+           x="1765.9" y="440.3" width="143.5" height="27.69999999999999"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M 1909.4 467.7 1909.2 468 1908.7 467.9 1908.7 467.7 1909.2 467.3 1909.4 467.7 Z" fill="none" stroke="#333" stroke-width="0.5740000000000001" stroke-linejoin="round"/>
+    <path d="M 1881.2 457.1 1881.6 457.1 1881.9 457.3 1882 457.7 1881.8 457.8 1881.9 458 1881.8 458.2 1881.2 458.2 1881 458 1881 457.8 1880.8 457.5 1880.8 457.2 1881.2 457.1 Z" fill="none" stroke="#333" stroke-width="0.5740000000000001" stroke-linejoin="round"/>
+    <path d="M 1766.5 440.5 1766.6 440.8 1766.3 440.8 1766 441.3 1765.9 441.2 1766.2 440.4 1766.6 440.3 1766.5 440.5 Z" fill="none" stroke="#333" stroke-width="0.5740000000000001" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1837.65" y="501.08000000000004"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="9.9876" font-weight="700" fill="#1a202c">Federated States of Micronesia</text>
+</svg>

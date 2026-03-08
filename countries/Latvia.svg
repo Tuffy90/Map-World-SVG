@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1082.004 130.80400000000003 39.092000000000056 49.492000000000004" width="800" height="1013">
+  <!-- Soft background -->
+  <rect x="1082.004" y="130.80400000000003" width="39.092000000000056" height="49.492000000000004" fill="#eef2f7" rx="0.5863800000000008"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1112.8 136.5l2.5 1.3 1 2.9 2.1 3.6-4.6 2.3-2.7 1-5-2.9-2.5-0.4-0.9-1.2-4.5 0.6-7.9-0.4-5.1 1.8-0.5-4.5 1.7-3.8 4.1-2 4.4 4.5 3.7-0.2 0.1-4.6 3.8-1 2.1 0.7 4.4 2.2 3.8 0.1z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.15636800000000023" dy="0.23455200000000034" stdDeviation="0.2736440000000004" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFAAQMAAAAWA19JAAAABlBMVEWdIjX///941e63AAAARElEQVR42u3MMQ0AAAgDsPk3DRqWcJFWQBMAAAAAAAAAAACA0hwTCoVCoVAoFAqFQqFQKBQKhX9CAAAAAAAAAAAAgNICAOntHunXUFkAAAAASUVORK5CYII="
+           x="1084.6999999999998" y="133.50000000000003" width="33.700000000000045" height="14.099999999999994"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1112.8 136.5l2.5 1.3 1 2.9 2.1 3.6-4.6 2.3-2.7 1-5-2.9-2.5-0.4-0.9-1.2-4.5 0.6-7.9-0.4-5.1 1.8-0.5-4.5 1.7-3.8 4.1-2 4.4 4.5 3.7-0.2 0.1-4.6 3.8-1 2.1 0.7 4.4 2.2 3.8 0.1z" fill="none" stroke="#333" stroke-width="0.1348000000000002" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1101.5499999999997" y="171.89600000000002"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="2.345520000000003" font-weight="700" fill="#1a202c">Latvia</text>
+</svg>

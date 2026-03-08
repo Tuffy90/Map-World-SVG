@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1083.048 140.94800000000004 31.20399999999984 49.20399999999995" width="800" height="1261">
+  <!-- Soft background -->
+  <rect x="1083.048" y="140.94800000000004" width="31.20399999999984" height="49.20399999999995" fill="#eef2f7" rx="0.4680599999999976"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1111.1 147.6l1 2.7-3.6 2-0.5 3.4-4.8 2.3-4.7 0-1.4-1.9-2.5-0.7-0.6-1.5 0.2-1.7-2.2-0.9-5.1-1.1-1.7-5.1 5.1-1.8 7.9 0.4 4.5-0.6 0.9 1.2 2.5 0.4 5 2.9z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.12481599999999937" dy="0.18722399999999906" stdDeviation="0.2184279999999989" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGAAgMAAABASzstAAAACVBMVEUAakTBJy39uROFpPmTAAAA1ElEQVR42u3OQQ0AAAgEIEta0pSGuI9zkICa40pQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFAwDgIAAAAAAAAAAAAAAAAAAAAAAAAA//VxgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgrEFMiK0ovY5PMwAAAAASUVORK5CYII="
+           x="1085.2" y="143.10000000000002" width="26.899999999999864" height="14.899999999999977"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1111.1 147.6l1 2.7-3.6 2-0.5 3.4-4.8 2.3-4.7 0-1.4-1.9-2.5-0.7-0.6-1.5 0.2-1.7-2.2-0.9-5.1-1.1-1.7-5.1 5.1-1.8 7.9 0.4 4.5-0.6 0.9 1.2 2.5 0.4 5 2.9z" fill="none" stroke="#333" stroke-width="0.10759999999999946" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1098.65" y="181.75199999999998"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.8722399999999904" font-weight="700" fill="#1a202c">Lithuania</text>
+</svg>

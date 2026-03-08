@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1116.108 418.00800000000004 75.28399999999985 96.48400000000001" width="800" height="1025">
+  <!-- Soft background -->
+  <rect x="1116.108" y="418.00800000000004" width="75.28399999999985" height="96.48400000000001" fill="#eef2f7" rx="1.1292599999999977"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1178.1 441.1l0.2 5-0.8 1.9-3 0.2-1.9 3.6 3.5 0.5 3 3.1 1 2.6 2.6 1.5 3.5 7-3.8 4.2-3.4 3.8-3.5 3-4 0-4.5 1.5-3.6-1.5-2.3 1.8-5.1-4.3-1.4-2.7-3.1 1.3-2.6-0.4-1.5 1.1-2.6-0.8-3.5-5.3-0.9-2-4.3-2.6-1.4-3.8-2.4-2.8-3.9-3.3-0.1-2.1-3.1-2.6-3.9-2.5 1.7-0.7 2-1.2 1.3-5.8 1.5-2.9 4.1-0.9 1 1.7 2.9 3.8 1.6 0.5 2-1.1 4.1 0.3 0.8 1.3 5.6 0 0.2-1.3 2.9-1.3 0.5-1.8 2.1-1.3 4.8 3.7 2.9-0.7 2.7-4.6 3-3.5-0.5-3.9-1.5-1.8 3.4-0.4 0.4-1.4 2.6 0.4-0.6 4.8 0.9 4.6 2.9 2.5 0.8 2.2-0.1 3.2 0.8 0.2z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.3011359999999994" dy="0.4517039999999991" stdDeviation="0.526987999999999" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="1121.3" y="423.20000000000005" width="64.89999999999986" height="56.10000000000002"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1178.1 441.1l0.2 5-0.8 1.9-3 0.2-1.9 3.6 3.5 0.5 3 3.1 1 2.6 2.6 1.5 3.5 7-3.8 4.2-3.4 3.8-3.5 3-4 0-4.5 1.5-3.6-1.5-2.3 1.8-5.1-4.3-1.4-2.7-3.1 1.3-2.6-0.4-1.5 1.1-2.6-0.8-3.5-5.3-0.9-2-4.3-2.6-1.4-3.8-2.4-2.8-3.9-3.3-0.1-2.1-3.1-2.6-3.9-2.5 1.7-0.7 2-1.2 1.3-5.8 1.5-2.9 4.1-0.9 1 1.7 2.9 3.8 1.6 0.5 2-1.1 4.1 0.3 0.8 1.3 5.6 0 0.2-1.3 2.9-1.3 0.5-1.8 2.1-1.3 4.8 3.7 2.9-0.7 2.7-4.6 3-3.5-0.5-3.9-1.5-1.8 3.4-0.4 0.4-1.4 2.6 0.4-0.6 4.8 0.9 4.6 2.9 2.5 0.8 2.2-0.1 3.2 0.8 0.2z" fill="none" stroke="#333" stroke-width="0.25959999999999944" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1153.75" y="506.0920000000001"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="4.517039999999991" font-weight="700" fill="#1a202c">South Sudan</text>
+</svg>

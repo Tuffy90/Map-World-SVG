@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="655.4319999999999 460.9319999999998 27.736000000000104 61.43600000000009" width="800" height="1772">
+  <!-- Soft background -->
+  <rect x="655.4319999999999" y="460.9319999999998" width="27.736000000000104" height="61.43600000000009" fill="#eef2f7" rx="0.4160400000000015"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M681 464.9l-3.1 5.5 0.3 4.4 2.2 3.8-1.1 2.7-0.5 3-1.5 2.7-3.2-1.4-2.7 0.7-2.3-0.6-0.6 1.9 1 1.2-0.6 1.4-3.1-0.6-3.3-5.6-0.7-3.6-1.8 0-2.4-4.6 1.1-3.4-0.3-1.5 3.5-1.6 1-5.8 6.8 1.3 0.6-1.2 4.6-0.5 6.1 1.8z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.11094400000000042" dy="0.16641600000000062" stdDeviation="0.19415200000000074" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGrBAMAAACiYDt4AAAAG1BMVEW0Ci3///83fj/syB28Iz+wzLPemSDOYiW4FitEvwmfAAAFO0lEQVR42u3dwWrbWACFYUNMrG1foU8QUHFmaXCZN+i+oNLp0mCYdSDBzmMPbieT2JGlKx0nU9B3lkNn85Hb37qx3dlHizZDABAgQIAGECBAgAYQIECABhAgQIAGECBAgAYQIECABhAgQIAGECBAgAYQIECABhAgQIAGECBAgAANIECAAA0gQIAADSBAgAANIECAAA0gQIAADSBAgAANIECAAA0gQIAADSBAgAANIMDfAfCLRZt9sGgAAQIECNAAAgQI0AACBAjQAAIECNAAAgQI0AACBAjQAAIECNAAAgQI0AACBAjQAAIECNAOgJ8t2szMzMzM3mLVHYNoiw2DaNdfGUS7+oNBtO0tg2jNkkEU4bqGEEW4rmU4inBdy3AU4bqW4SjCdf2JQhLhupbhZHUtw8keDoArDkmEZTiMcF3fcBi99QFQhqMIy3AaYRkOIyzD0VXCYa4TogjLcBhhGR69avsL0K1+FmEZHrv5E6AMRxGW4bHbPQG6TogiLMNjt30ClOHgKsF1Qh5hGQ4jLMPjdv0MKMNRhP1yPYywDIcRluFRq+oXu+ORRFiGwwjL8JjdvwSU4SjCMhxGWIbHrK5l+GIRluEwwjI8fFfHgDdEkgjLcBhhGU4j7JfrQzc/BVwxSSIsw2GEZXjgqvUpoF+uRxGW4TTCMhxGWIaHbf8a0HVCFGEZPtnie+ea14DL7v9jcj+g2/qim95lw/yifssJJub6koA/pvjX4NYBDg9x4wBnz7v7SwFO9SVidaFDPN17huoih3h5N+GX0w5wuHXu923aj3SNA/w/H+LJX9LsHOBsj1uPINmil9MrftEh/kEvulVwgLOrwaUDnF0NOsDZIXaAs1sFB/gl4N4jSCi4dQn4vod46ncI8a2CA/xqa3cI4RoH+N0OsQOc3So4wO0rvRr0CHJue5eA73GI3SFktwoOcNfm7hDCXTvAb3uIHeDwic4lTN+tjJ/AcH1/BxLq3oNX0W98o+AeoXtXfYA3jJIIy3AYYRnuW++1tE+uh8/CMpxFWIa7V3Ah+JVSEmEZju5iZDiOsAynEfZ1qmGEZbhrRe/1leHzuy8B9K3mUYRlOIywDHfdxZS9tUOGB0R42chwFOHNQoaTCH9ru1+4IVUa4UNwq60Mj47w6vBfH2S4dO1vJLrbyfC4CN+eO9oyXBTh53cCPjQyXLKrc+8ErHYyXPIcsj7f2q1b/aERPn4rb+Xf+Boa4ZNQ7L3HrXfzrlN6fL5XtHoi/OrThNXRIZbhvghvul8lynBPhNs+TVj9KcOlVwntHwd+bFwnFEZ40/uoR6srwmc/DryT4Y7t+8/n89Wg64SOCHf8dD3I8PmtCz5N+N/VoAyfjfDtJf7UhCPc93Hgf68GXSeci3Dfx4GfrgZluD3Ct6VHXYZbrxJKPs//61bBdUJrhDfFP6sy3HYyy1R+3jrI8Oma4q8U+3k1KMMtES4Ow8Iv19tMyr9S7HA1KMOnER7ynYCPjQyf7H7Yj9TCW81PIzzwOwF3Mny8vwb++epvZkceg59t59CONvhVySMzMzOzqe+zRZt9sGgAAQIECNAAAgQI0AACBAjQAAIECNAAAgQI0AACBAjQAAIECNAAAgQI0AACBAjQAAIECNAOgF8s2uyjRQMIECBAgAYQIECABhAgQIAGECBAgAYQIECABhAgQIAGECBAgAYQIECABhAgQIAGECBAgAYQIECAAA0gQIAADSBAgAANIECAAA0gQIAADSBAgAANIECAAA0gQIAADSBAgAANIECAAA0gwN9h/wBHbD/IBzeQqwAAAABJRU5ErkJggg=="
+           x="657.5999999999999" y="463.0999999999998" width="23.40000000000009" height="27.10000000000008"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M681 464.9l-3.1 5.5 0.3 4.4 2.2 3.8-1.1 2.7-0.5 3-1.5 2.7-3.2-1.4-2.7 0.7-2.3-0.6-0.6 1.9 1 1.2-0.6 1.4-3.1-0.6-3.3-5.6-0.7-3.6-1.8 0-2.4-4.6 1.1-3.4-0.3-1.5 3.5-1.6 1-5.8 6.8 1.3 0.6-1.2 4.6-0.5 6.1 1.8z" fill="none" stroke="#333" stroke-width="0.10840000000000032" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="669.3" y="513.9679999999998"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.664160000000006" font-weight="700" fill="#1a202c">Suriname</text>
+</svg>

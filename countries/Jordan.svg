@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1174.548 285.34800000000007 25.70399999999985 61.20399999999991" width="800" height="1905">
+  <!-- Soft background -->
+  <rect x="1174.548" y="285.34800000000007" width="25.70399999999985" height="61.20399999999991" fill="#eef2f7" rx="0.38555999999999774"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1198.1 295.3l-0.9 1-10.4 3.2 6 6.5-1.6 1-0.7 2.2-4.1 0.9-1.1 2.3-2.1 2-6.2-1.1-0.3-0.9 1.8-10.2-0.4-2.5 0.6-1.9-0.4-4 0.7-2 6.3 2.6 9.7-6.9 3.1 7.8z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.10281599999999941" dy="0.1542239999999991" stdDeviation="0.17992799999999895" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAAKlBMVEXOESb///8AAAAAej1AQEBAm23zwsfaTFyaKys0BAk0YDeaDBzojJb65ehWZ6iGAAAFD0lEQVR42u3dsVLbQBDG8U1jN/ZM1JgGmrzCvUJeIT1UbmBGNNBAlypvlA430JAZ3CRNHiZgDGMTCqRvbO3t/q+QXXgL/0anvTtJe/bzC01pZgiKgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAiqgAgaggMDZhc0BAcHzC1oCDoAzCxoCLoAzCtoCDoBzCpoCLoBzCloCDoCzChoCLoCzCdoCDoDzCZoCLoDzCVoCDoEzCRoCLoEzCNoCDoFzCJoCLoFzCFoCDoGzCBoCLoGjC9oCDoHjC5oCLoHjC1oCFYAGFnQEKwCMK6gIVgJYFTB/QHa968R2x4B7aIJ2AzBigAjChqCVQHGEzQEKwOMJmgIVgcYS9AQrBAwkqAhWCVgHEFDsFLAKIKGYLWAMQQNwYoBIwgaglUD1i9oCFYOWLugIVg9YN2ChmAAwJoFDcEQgPUKGoL7BmwR1ADnnIMa4IxeLAFOmhZBBXDa3JBJFMDz5oFcrAAumgNGMwpg08wMwf6Ak8eYFsEegJPTldvoMWaVRca/GFF3OwOXR3erHNI0nx8/r5aMBzsCLprmb/t0fMwi45Nml7nkIiTg9Onn86fD7LZ56cgIfvxPjfe5jnMRENBOtgIPWd3qCvhpK/DBEOwIONkKbA3Brley5UbczAzBroCLjbgDQ7Az4HQj7sYQ7Aw42eclsBZB6zmOOTQEuwJebwXOEewIOHoTeQNgJ8Dx8k3krMWvC+DJf6GH+HUAvH4ndo7fhwEn7wbf4PdRwPHV7dtr4NHpHX6dhjGX92evYb/vL+m/PZZFX88+8kcvwPH+ACMuqG6u6uPnGzDkTaUXwLPdL8bEvK25Hg3OVnO6Fr++gMerddUWv56Ah8/T4ha/PoCj59nbaJeTuNCPt43W95IWuwOM/YDldN11JzsDDP6I7/TP+sv5MX69AF9yx/gYvz3NyaL7NfiFAUzzsiF+LgF54TqpH0UnQgBS9iSvH6Wf6gek+FhqPwowVg5ICdDsfpRBrhmQQtz4sRlBvYBsh4HfkIBsCYTfkIBsi4bfkIBsDYnfkIBsj4vfkIBsEY7fkIAB/Rr86gH88S1i26NfCdnwqwQwql/BrwrAuH4FvwoAI/sV/NwDxvYr+DkHjO5X8HMNGN+v4OcYMINfwc8tYA6/gp9TwCx+BT+XgHn8Cn4OATP5FfzcAebyK/g5A8zmV/BzBZjPr+DnCDCjX8HPDWBOv4KfE8CsfgU/F4B5/Qp+DgAz+xX8BgfM7VfwGxgwu1/Bb1BA/Ap+AwLipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHipwHip7V/A6U+kl1g6BIAAAAASUVORK5CYII="
+           x="1176.7" y="287.50000000000006" width="21.399999999999864" height="26.89999999999992"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1198.1 295.3l-0.9 1-10.4 3.2 6 6.5-1.6 1-0.7 2.2-4.1 0.9-1.1 2.3-2.1 2-6.2-1.1-0.3-0.9 1.8-10.2-0.4-2.5 0.6-1.9-0.4-4 0.7-2 6.3 2.6 9.7-6.9 3.1 7.8z" fill="none" stroke="#333" stroke-width="0.10759999999999968" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1187.4" y="338.152"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.542239999999991" font-weight="700" fill="#1a202c">Jordan</text>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1211.36 235.76 20.880000000000265 48.88000000000001" width="800" height="1873">
+  <!-- Soft background -->
+  <rect x="1211.36" y="235.76" width="20.880000000000265" height="48.88000000000001" fill="#eef2f7" rx="0.313200000000004"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1230.8 253l-1.8 0.2-2.8-3.7-0.2-1-2.3 0-1.9-1.7-1 0.1-2.4-1.8-4.2-1.6-0.1-3.1-1.3-2.2 7-1 1.4 1.6 2.2 1.1-0.7 1.6 3.2 2.2-1.1 2.1 2.6 1.7 2.5 1 0.9 4.5z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.08352000000000107" dy="0.12528000000000158" stdDeviation="0.14616000000000187" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAAD1BMVEXZABIAM6DyqACiDTW2iiiq+uFNAAABRUlEQVR42u3QQREAIAwDsFrAAhawgH9NiOhrRyIhCQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8IFDJYuKQIECBQpEoECBAhEoUKBABAoUKBCBAgUKRKBAgQIRKFCgQAQKFCgQgQIFCkSgQIECEShQoECBCBQoUCACBQoUiECBAgUiUKBAgQgUKFAgAgUKFIhAgQIFIlCgQIEIFChQIAIFChSIQIECBQpEoECBAhEoUKBABAoUKBCBAmcEXirZVAQKFChQIAIFChSIQIECBSJQoECBCBQoUCACBQoUiECBAgUiUKBAgQgUKFAgAgUKFIhAgQIFCkSgQIECEShQoEAEChQoEIECBQpEoECBAhEoUKBABAoUKBCBAgUKRKBAgQIRKFCgQAQKFChQIAIFChSIQIECBSJQoECBCBQ4wgM+SvvHcnl91gAAAABJRU5ErkJggg=="
+           x="1212.8" y="237.20000000000002" width="18.000000000000227" height="15.999999999999972"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1230.8 253l-1.8 0.2-2.8-3.7-0.2-1-2.3 0-1.9-1.7-1 0.1-2.4-1.8-4.2-1.6-0.1-3.1-1.3-2.2 7-1 1.4 1.6 2.2 1.1-0.7 1.6 3.2 2.2-1.1 2.1 2.6 1.7 2.5 1 0.9 4.5z" fill="none" stroke="#333" stroke-width="0.07200000000000091" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1221.8000000000002" y="276.24"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.252800000000016" font-weight="700" fill="#1a202c">Armenia</text>
+</svg>

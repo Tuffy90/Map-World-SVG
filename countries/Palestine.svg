@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1174.9 292.40000000000003 4.400000000000036 38.69999999999993" width="800" height="7036">
+  <!-- Soft background -->
+  <rect x="1174.9" y="292.40000000000003" width="4.400000000000036" height="38.69999999999993" fill="#eef2f7" rx="0.06600000000000053"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1178.3 293.8l0.4 4-0.6 1.9-2.5 0.8 0.1-1.7 1.3-0.9-1.5-0.7 0.7-4.2 2.1 0.8z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.017600000000000143" dy="0.026400000000000215" stdDeviation="0.03080000000000025" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAFABAMAAADe49A5AAAALVBMVEXtLjgAljn///8AAABUVlJVuXvFMjN3FhzyZ26XUzgIAQH4srYmhDgpCAn72929tfIgAAAEc0lEQVR42u3dwa1TSRBAUS/QZyRWpEAKkwIpTDIsyYCQiIEMiGSCuN2vra5TIRzpyvbz667Xj39NmdfHHwgJ8PUZQgN8iTgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCirgCijgCirgCjo84A06POANOj7gDDo94AeDsiBcAzo54BeDoiJcATo54CeDkiNcADo54EeDH96mzCPD15dvQWQX4+gmwzT9/AYr4KODQiBcCzox4IeDMiFcCjox4KeDEiJcCTox4LeDAiBcDzot4MeC8iFcDjot4OeC0iJcDTot4PeCwiDcAzop4A+CsiHcAjop4C+CkiLcATop4D+CgiDcBzol4E+CciHcBjol4G+CUiLcBTol4H+CQiDcCzoh4I+CMiHcCjoh4K+CEiLcCToh4L+CAiDcD3h/xZsD7I94NeH3E2wFvj3g74O0R7we8POIHAO+O+AHAuyN+AvDqiB8BvDniRwBvjvgZwIsjfgjw3ogfArw34qcAr434McBbI34M8NaInwO8NGKAEvYhAtDXGAH7KedhAkCPswTskf6dgP5UEvBRwJsD9mrH+wN6uUjARwG9YCngo4C3B+yYw3sDOmgj4KOADhsK+CjghIAd+X9fQJdOCPgooIt3BHwUcErArr97T0AXMAr4KKBLaAV8FHBSwK6Cfz9AywgEfBTQQhYBHwWcFrC1aO8FaDGfgI8CWk4q4KOAEwO2Ivx9AC2pF/BRwKEBLwP8+G/qLAL89XXqrPH79BVgCvg3QAEfBBwc8BLAyQEvAZwc8ArA0QEvAJwd8ALA2QF3wOEBZ8DpAWfA6QFXwPEBR0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABN0ABN0ABR0ABt/kfdMYRdkwt2r8AAAAASUVORK5CYII="
+           x="1175.5" y="293.00000000000006" width="3.2000000000000455" height="7.499999999999943"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1178.3 293.8l0.4 4-0.6 1.9-2.5 0.8 0.1-1.7 1.3-0.9-1.5-0.7 0.7-4.2 2.1 0.8z" fill="none" stroke="#333" stroke-width="0.029999999999999773" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1177.1" y="322.70000000000005"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="0.2640000000000021" font-weight="700" fill="#1a202c">Palestine</text>
+</svg>

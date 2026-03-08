@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1545.3240000000003 344.32399999999984 63.95199999999974 139.85200000000012" width="800" height="1749">
+  <!-- Soft background -->
+  <rect x="1545.3240000000003" y="344.32399999999984" width="63.95199999999974" height="139.85200000000012" fill="#eef2f7" rx="0.9592799999999961"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1586.5 363.5l-6.5 5.4-3.7 6.1-0.6 4.5 5.3 6.7 6.5 8.4 5.7 4 4.1 5.1 4 11.9 0.4 11.3-4.3 4.2-6.1 4.2-4.2 5.3-6.6 6-2.3-4.1 1.2-4.4-4.4-3.6 4.6-2.6 5.9-0.5-2.8-3.8 9-5-0.1-7.7-1.8-4.3 0.2-6.4-2-4.5-4.9-4.5-4.4-5.6-5.7-7.6-7.3-3.9 1.2-2.3 3.3-1.7-3-5.6-6.8 0-3.5-5.8-4-5.1 2.7-1.6 4.4 0.1 5.3-0.8 4.1-3.4 3.1 2.4 5.3 1.2-0.3 3.7 3.1 2.6 5.9 1.7z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.255807999999999" dy="0.38371199999999844" stdDeviation="0.44766399999999823" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="1552.9000000000003" y="351.89999999999986" width="48.79999999999973" height="94.7000000000001"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1586.5 363.5l-6.5 5.4-3.7 6.1-0.6 4.5 5.3 6.7 6.5 8.4 5.7 4 4.1 5.1 4 11.9 0.4 11.3-4.3 4.2-6.1 4.2-4.2 5.3-6.6 6-2.3-4.1 1.2-4.4-4.4-3.6 4.6-2.6 5.9-0.5-2.8-3.8 9-5-0.1-7.7-1.8-4.3 0.2-6.4-2-4.5-4.9-4.5-4.4-5.6-5.7-7.6-7.3-3.9 1.2-2.3 3.3-1.7-3-5.6-6.8 0-3.5-5.8-4-5.1 2.7-1.6 4.4 0.1 5.3-0.8 4.1-3.4 3.1 2.4 5.3 1.2-0.3 3.7 3.1 2.6 5.9 1.7z" fill="none" stroke="#333" stroke-width="0.3788000000000004" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1577.3000000000002" y="475.776"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="3.8371199999999845" font-weight="700" fill="#1a202c">Vietnam</text>
+</svg>

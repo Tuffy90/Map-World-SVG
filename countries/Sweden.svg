@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1030.4560000000001 63.55599999999996 64.0880000000001 121.98800000000003" width="800" height="1523">
+  <!-- Soft background -->
+  <rect x="1030.4560000000001" y="63.55599999999996" width="64.0880000000001" height="121.98800000000003" fill="#eef2f7" rx="0.9613200000000014"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1088.2 87l-7 1.6-3.5 3.9 1.3 3.5-6.2 4.5-7.8 5-2.1 8.1 3.7 4.1 4.8 3.3-3.3 6.6-4.6 1.4-0.6 10-2.1 5.7-5.7-0.6-2.2 4.8-5.5 0.3-1.9-5.7-4.5-6.9-4.2-8.4 1.8-3.4 3.4-4 0.8-6.9-3.1-2.9-1-7.7 2.4-5.4 4.3 0.1 1.3-2.2-1.8-2 5.7-7.9 3.4-6.1 2.3-3.9 4 0 0.6-3.1 8 0.9-0.1-3.6 2.6-0.2 6 2.7 7.2 3.7 1.8 8.5 1.8 2.2z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.25635200000000036" dy="0.3845280000000006" stdDeviation="0.4486160000000007" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGQAQMAAAAEPUNmAAAABlBMVEX+ywAAUpP1seVEAAAAiElEQVR42u3ZsQ0AIAwEsd9/6dDREQmljG8AL3CpV7nVTwECgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCASuAiVJkiRJkiRJktTnSQGBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAIH4AEXbi2aNpHOaAAAAABJRU5ErkJggg=="
+           x="1036.8000000000002" y="69.89999999999996" width="51.40000000000009" height="79.30000000000003"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1088.2 87l-7 1.6-3.5 3.9 1.3 3.5-6.2 4.5-7.8 5-2.1 8.1 3.7 4.1 4.8 3.3-3.3 6.6-4.6 1.4-0.6 10-2.1 5.7-5.7-0.6-2.2 4.8-5.5 0.3-1.9-5.7-4.5-6.9-4.2-8.4 1.8-3.4 3.4-4 0.8-6.9-3.1-2.9-1-7.7 2.4-5.4 4.3 0.1 1.3-2.2-1.8-2 5.7-7.9 3.4-6.1 2.3-3.9 4 0 0.6-3.1 8 0.9-0.1-3.6 2.6-0.2 6 2.7 7.2 3.7 1.8 8.5 1.8 2.2z" fill="none" stroke="#333" stroke-width="0.3172000000000001" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1062.5000000000002" y="177.14399999999998"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="3.8452800000000056" font-weight="700" fill="#1a202c">Sweden</text>
+</svg>

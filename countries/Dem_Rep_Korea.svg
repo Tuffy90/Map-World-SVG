@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1633.1879999999994 223.38800000000003 31.224000000000633 69.32399999999998" width="800" height="1776">
+  <!-- Soft background -->
+  <rect x="1633.1879999999994" y="223.38800000000003" width="31.224000000000633" height="69.32399999999998" fill="#eef2f7" rx="0.4683600000000095"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1660.3 229.9l1.4 1.1-2.2-0.4-1 2.2-0.3 2.1 2.8 4.6-1.9 1.4-0.3 1.1-0.9 1.9-2.9 1.1-1.4 1.7 1.3 2.7-0.3 0.7 2.6 1.1 4.4 2.8 0 1.5-2 0.4-3.6 0.4-0.6 2.8-2.5-0.2 0 0.6-3.2-1.2-0.1 1.2-1.3 0.5-0.7-1.2-1.7-0.6-1.9-1 0.1-2.8 0.9-0.8-1-1.1-0.4-3.5-0.9-1-3.4-0.7-3.4-1.7 2.1-4.1 3.9-3.4 1.1-4.6 3.6 2 4.6 0.3-2.8-3.4 6.4-2.7 0-3.6 5.5 3.8z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.12489600000000253" dy="0.1873440000000038" stdDeviation="0.21856800000000443" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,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"
+           x="1635.8999999999994" y="226.10000000000002" width="25.800000000000637" height="33.89999999999998"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1660.3 229.9l1.4 1.1-2.2-0.4-1 2.2-0.3 2.1 2.8 4.6-1.9 1.4-0.3 1.1-0.9 1.9-2.9 1.1-1.4 1.7 1.3 2.7-0.3 0.7 2.6 1.1 4.4 2.8 0 1.5-2 0.4-3.6 0.4-0.6 2.8-2.5-0.2 0 0.6-3.2-1.2-0.1 1.2-1.3 0.5-0.7-1.2-1.7-0.6-1.9-1 0.1-2.8 0.9-0.8-1-1.1-0.4-3.5-0.9-1-3.4-0.7-3.4-1.7 2.1-4.1 3.9-3.4 1.1-4.6 3.6 2 4.6 0.3-2.8-3.4 6.4-2.7 0-3.6 5.5 3.8z" fill="none" stroke="#333" stroke-width="0.13559999999999992" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1648.7999999999997" y="284.312"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="1.873440000000038" font-weight="700" fill="#1a202c">Dem. Rep. Korea</text>
+</svg>

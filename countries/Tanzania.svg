@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="1148.4959999999996 502.79600000000016 70.80800000000015 109.80799999999975" width="800" height="1241">
+  <!-- Soft background -->
+  <rect x="1148.4959999999996" y="502.79600000000016" width="70.80800000000015" height="109.80799999999975" fill="#eef2f7" rx="1.0621200000000022"/>
+
+  <defs>
+    <clipPath id="cs">
+        <path d="M1167 508.4l-0.2 3.9-1.1 4.5 1.6 2.5 2.5-1.5 3.3-0.4 0.7 0.8 3.3-1.6-2.3-2.2 1.9-2.9 2.8-2.9 20.5 13.1 0.3 3.7 8.1 6.4-2.8 8 0.3 3.6 3.5 2.3 0.2 1.7-1.7 3.9 0.3 1.9-0.4 3.1 1.8 4 2.2 6.4 2 1.4-4.6 3.7-6.2 2.5-3.4-0.1-2.1 1.9-3.9 0.2-1.5 0.8-6.7-1.8-2.2 0.2 0.1-0.1-1.8-2.4-0.3-6.8-2.9-3.4-0.4 1.2-1-1.7-5.5-1.2-3.2-1.9-3.6-1.1-2.2-1.1-0.3-0.2-2.7-6.6-0.4-3.9-4.5-4.4 1.4-2.4-1.1-2.6 0.2-2.7-1-0.9 0.3-2.8 0.6-0.1 2-2.3 2.3-3.4 1.4-1.3 0-2.1-1.2-1.5-0.3-2.5 1.6-0.8 0.3-3.8-2.2-3.6 2-0.8 6.2 0.1z"/>
+    </clipPath>
+    <filter id="sh">
+      <feDropShadow dx="0.2832320000000006" dy="0.4248480000000009" stdDeviation="0.49565600000000104" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Flag clipped to country shape -->
+  <g filter="url(#sh)">
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAoAAAAGrCAMAAABnkNZ5AAAAOVBMVEUAo91xXgm2lw/lvxXvzBoiHALDyDMetToAAAD80RZRQwYkqsHJpxGPwyditpA9uTSWfQxdvi+UvmjI2rXDAAAIjklEQVR42u3dTXLkRBhF0fIvVbab7vb+F0vAmEEXGG5mfuftQNKNM1EqdPnNBuz76+2ufbxc/6ddPJwB+3Zffrcf16sAreLv6e0qQJvAnwDxl/InQPyl/AkQfyl/AsRfyp8A8ZfyJ0D8pfwJEH8pfwLEX8qfAPGX8idA/KX8CRB/KX8CxF/KnwDxdxWgjeVPgPgToM3lT4D4E6AV/D2+XAVo0/kT4Ez+Hl6uArSKv4+F8hPgQP6uVwEa/gSIPwHabP4EiD8B2lz+BIg/Adpc/gSIPwHaXP4EOIG/H9erAA1/AsSfAA1/AsSfAA1/AsSfAG00fwLEnwBtLn8CxJ8AbS5/AsSfAG0ufwLEnwBtLn8CxJ8AbS5/AsSfAO3f8/f0chWg4U+AI/l7uwrQ8CdA/AnQ8CdA/AnQ8CdA/AnQ8CdA/AnQ8CdA/AnQ8CdA/AnQ8PfXXgSIv3APzwLEX8ffx+0mQPx1/N0EiL+SPwHiL+VPgPhL+RMg/lL+BIi/lD8B4i/lT4D4S/kTIP5S/gSIv5Q/AeIv5U+A+Ev5EyD+Uv4EiL+UPwHiL+VPgPhL+RMg/lL+BIi/lD8B4i/lT4D4S/kTIP5S/gSIv5Q/AeIv5U+A+Ev5EyD+Uv4EuAh/j0P5EyD+Uv4EuAR/L2P5EyD+Uv4EiL+Uv9vtVYD46/i7fV4EiL+Ov/eLAPFX8idA/H0Zf4//gD8B4i/lT4D4S/kTIP5S/gSIv5Q/AeIv5U+A+Ev5EyD+Uv4EiL+UPwHiL+VPgPhL+RMg/lL+BIi/lD8B4i/lT4D4S/kTIP5S/gSIv5Q/AeIv5U+A+Ev5EyD+Uv4EiL+UPwHiL+VPgL/O3zP+vp4/AeLv1/b29J/wJ0D8pfwJEH8pfwLEX8qfAPGX8idA/KX8CRB/KX8CxF/KnwDxl/InQPx9FX/P7xcB4m8z/gSIv5Q/AX4Jf88P+BMg/jbkT4D4S/kTIP5S/gSIv5Q/AeIv5U+A+Ev5EyD+Uv4EiL+UPwHiL+VPgPhL+RMg/v5cxp8A8ZfyJ0D8pfwJEH8pf+MDxF/L3/AA8VfzNztA/OX8TQ4QfwvwNzhA/K3A39gA8bcGf1MD/Hknfx/T+fv9IkD8fdkeluFvZIDT+Xv5WIe/gQHi73kh/uYFiL+l+JsWIP4W429YgPhbjb9RAeJvPf4mBYi/BfmbEyD+luRvTID4W5O/IQHib1X+ZgSIv2X5mxAg/hbmb0CA+FuZv+MDxN/a/J0eIP4W5+/sAPG3PH9HB4i/9fk7OED87cDfuQHibwv+Tg0Qf5vwd2iA+NuFvyMDxN+9/L1fBIi/kfydFyD+tuLvuADxtxd/hwWIv934OytA/G3H30kB4m9D/g4KEH878ndMgPfy94S/iwA7/h7xdxFgx9/bcP5e3y8CxB/+jggQfzvzt3+A+Nuav90DxN/m/G0eIP5252/rAPG3P387B4i/A/jbN0D8HcHftgHi7wz+Ng0Qf6fwt2eA4/l7PIa/HQPE30H8bRgg/k7ib7sA8XcWf7sFiL/D+NsrQPwdx99WAeLvPP42ChB/J/K3T4D4O5K/XQLE36H8bRIg/k7lb4sA8XcufzsEiL+D+dsgQPydzN/yAeLvbP5WDxB/h/O3doD4O56/pQPE3/n8LRwg/ibwt26A+BvB36oB4m8If4sGiL8p/C0ZIP7m8LdigPgbxN96AeJvFH/LBYi/WfwtFiD+pvG3VoD4G8ffSgHibyB/CwU4/U9vb08T+VsmQPzN5G+VAPE3lL81AsTfWP6WCBB/c/lbIED8TeavDxB/992Az/eLAPGHvzMCxN90/tIA8Ye/MkD84S8MEH/4KwPEH/7CAPGHvzJA/OEvDBB/+CsDxB/+wgDxh78yQPyNPvhSB4g//JUB4g9/YYD4w18ZIP7wFwaIP/yVAeIPf2GA+MNfGSD+8BcGiD/8lQF+wx/+ugDxh78yQPzhLwwQf/grA8Qf/sIA8Ye/MkD84S8MEH/4KwPEH/7CAPGHvzJA/OEvDPBe/j7wdxEg/vB3RID4w18ZIP7wFwaIP/yVAeIPf2GA+MNfGSD+8BcGiD/8lQHiD39hgPjDXxkg/vAXBog//JUB4g9/YYD4w18ZIP7wFwb4HX/4CwOczt/DM/7CAPGHvzJA/OEvDBB/+CsDxB/+wgDxh78yQPzhLwwQf/grA8Qf/sIA8Ye/MkD84S8MEH/4KwPEH/7CAPGHvzJA/OEvDBB/+CsDxB/+wgDxh78yQPzhLwwQf/grA8Qf/sIA8Ye/MkD84S8MEH/4KwPEH/7CAPGHvzJA/OEvDPDnK/7w1wWIP/yFAeIPf2WA+MNfGCD+7rv+G/6+NED84S8M8Dv+8BcGiD/8lcMf/tLhD3/bBIg/vYQB4g9/ZYD4E0sYIP7wVwaIP6WEAfrTG/7KAE/j74q/nQLEH/7KAPGnkTBA/OGvDBB/AgkDxB/+ygDxp44wQPzhrwwQf9IIA8Qf/soA8aeLMED84a8MEH+iCAPEH/7KAPGniDBA/OGvDBB/cggDxB/+ygCP4+8H/jYKEH/4KwOczt/zpxDCAPGHvzJA/KkgHP7wlw5/lg5/JkD8CRB/JkD8CRB/JkD8CfBo/j7xJ8CQPwdfBIg/OyRA/AkQfzY0QPwJEH82NED8CdCrDxsaIP4EiD8bGiD+BIg/Gxog/gSIPxsaIP4EiD8bGiD+BIg/Gxog/gSIPxsaIP4EiD8bGiD+BIg/Gxog/gSIPxsaIP4EiD8bGiD+BIg/Gxog/gSIPxsaIP4EiD8bGiD+BIg/Gxog/gSIPxsaIP4EiD8bGuCd/N3wJ0D82SEB4k+A+LOhAeJPgPizoQHiT4D4s6EB4s8u+LOZAeLPwgDxZ2WA+LMwQPxZGSD+LAwQf1YGiD8LA8SflQHe+9XHp+cjQPzZGQHiz8IAX/Bnf7M/AJMf+HPU0HQWAAAAAElFTkSuQmCC"
+           x="1153.9999999999995" y="508.3000000000001" width="59.80000000000018" height="68.79999999999978"
+           clip-path="url(#cs)" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+
+  <!-- Outline -->
+    <path d="M1167 508.4l-0.2 3.9-1.1 4.5 1.6 2.5 2.5-1.5 3.3-0.4 0.7 0.8 3.3-1.6-2.3-2.2 1.9-2.9 2.8-2.9 20.5 13.1 0.3 3.7 8.1 6.4-2.8 8 0.3 3.6 3.5 2.3 0.2 1.7-1.7 3.9 0.3 1.9-0.4 3.1 1.8 4 2.2 6.4 2 1.4-4.6 3.7-6.2 2.5-3.4-0.1-2.1 1.9-3.9 0.2-1.5 0.8-6.7-1.8-2.2 0.2 0.1-0.1-1.8-2.4-0.3-6.8-2.9-3.4-0.4 1.2-1-1.7-5.5-1.2-3.2-1.9-3.6-1.1-2.2-1.1-0.3-0.2-2.7-6.6-0.4-3.9-4.5-4.4 1.4-2.4-1.1-2.6 0.2-2.7-1-0.9 0.3-2.8 0.6-0.1 2-2.3 2.3-3.4 1.4-1.3 0-2.1-1.2-1.5-0.3-2.5 1.6-0.8 0.3-3.8-2.2-3.6 2-0.8 6.2 0.1z" fill="none" stroke="#333" stroke-width="0.27519999999999917" stroke-linejoin="round"/>
+
+  <!-- Label -->
+  <text x="1183.8999999999996" y="604.204"
+        text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="4.248480000000009" font-weight="700" fill="#1a202c">Tanzania</text>
+</svg>
