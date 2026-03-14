@@ -6,222 +6,251 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
        min-height:100vh;padding:30px}
-  h1{text-align:center;color:#fff;font-size:2.5rem;margin-bottom:30px;
-     text-shadow:0 2px 10px rgba(0,0,0,.5)}
+    h1{text-align:center;color:#fff;font-size:2.5rem;margin-bottom:20px;
+      text-shadow:0 2px 10px rgba(0,0,0,.5)}
+  .search-container{max-width:600px;margin:0 auto 30px;padding:0 20px}
+  #search{width:100%;padding:15px 25px;border-radius:30px;border:none;
+          background:rgba(255,255,255,.1);backdrop-filter:blur(5px);
+          color:#fff;font-size:1.1rem;outline:none;border:1px solid rgba(255,255,255,.2);
+          transition:all .3s ease; box-shadow: 0 4px 15px rgba(0,0,0,0.2)}
+  #search:focus{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.4);
+                box-shadow:0 0 25px rgba(66, 135, 245, 0.3)}
+  #search::placeholder{color:rgba(255,255,255,0.5)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;max-width:1600px;margin:0 auto}
   .card{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border-radius:16px;
-        padding:12px;transition:transform .3s,box-shadow .3s;border:1px solid rgba(255,255,255,.1)}
+         padding:12px;transition:transform .3s,box-shadow .3s;border:1px solid rgba(255,255,255,.1);
+         display: flex; flex-direction: column; align-items: center; justify-content: center}
+  .card span{color: rgba(255,255,255,0.8); margin-top: 10px; font-weight: 500; text-align: center; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%}
   .card:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 15px 40px rgba(0,0,0,.4)}
-  .card img{width:100%;height:auto;border-radius:10px}
+  .card img{width:100%;height:auto;border-radius:10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2)}
 </style>
 </head><body>
 <h1>🌍 Countries with Flags</h1>
-<div class="grid">
-      <div class="card"><img src="Afghanistan.svg" alt="Afghanistan" loading="lazy"/></div>
-      <div class="card"><img src="Angola.svg" alt="Angola" loading="lazy"/></div>
-      <div class="card"><img src="Albania.svg" alt="Albania" loading="lazy"/></div>
-      <div class="card"><img src="United_Arab_Emirates.svg" alt="United Arab Emirates" loading="lazy"/></div>
-      <div class="card"><img src="AR.svg" alt="AR" loading="lazy"/></div>
-      <div class="card"><img src="Armenia.svg" alt="Armenia" loading="lazy"/></div>
-      <div class="card"><img src="Australia.svg" alt="Australia" loading="lazy"/></div>
-      <div class="card"><img src="Austria.svg" alt="Austria" loading="lazy"/></div>
-      <div class="card"><img src="Azerbaijan.svg" alt="Azerbaijan" loading="lazy"/></div>
-      <div class="card"><img src="Burundi.svg" alt="Burundi" loading="lazy"/></div>
-      <div class="card"><img src="Belgium.svg" alt="Belgium" loading="lazy"/></div>
-      <div class="card"><img src="Benin.svg" alt="Benin" loading="lazy"/></div>
-      <div class="card"><img src="Burkina_Faso.svg" alt="Burkina Faso" loading="lazy"/></div>
-      <div class="card"><img src="Bangladesh.svg" alt="Bangladesh" loading="lazy"/></div>
-      <div class="card"><img src="Bulgaria.svg" alt="Bulgaria" loading="lazy"/></div>
-      <div class="card"><img src="Bosnia_and_Herzegovina.svg" alt="Bosnia and Herzegovina" loading="lazy"/></div>
-      <div class="card"><img src="Belarus.svg" alt="Belarus" loading="lazy"/></div>
-      <div class="card"><img src="Belize.svg" alt="Belize" loading="lazy"/></div>
-      <div class="card"><img src="Bolivia.svg" alt="Bolivia" loading="lazy"/></div>
-      <div class="card"><img src="Brazil.svg" alt="Brazil" loading="lazy"/></div>
-      <div class="card"><img src="Brunei_Darussalam.svg" alt="Brunei Darussalam" loading="lazy"/></div>
-      <div class="card"><img src="Bhutan.svg" alt="Bhutan" loading="lazy"/></div>
-      <div class="card"><img src="Botswana.svg" alt="Botswana" loading="lazy"/></div>
-      <div class="card"><img src="Central_African_Republic.svg" alt="Central African Republic" loading="lazy"/></div>
-      <div class="card"><img src="Canada.svg" alt="Canada" loading="lazy"/></div>
-      <div class="card"><img src="Switzerland.svg" alt="Switzerland" loading="lazy"/></div>
-      <div class="card"><img src="China.svg" alt="China" loading="lazy"/></div>
-      <div class="card"><img src="Cte_dIvoire.svg" alt="CГґte dIvoire" loading="lazy"/></div>
-      <div class="card"><img src="Cameroon.svg" alt="Cameroon" loading="lazy"/></div>
-      <div class="card"><img src="Democratic_Republic_of_the_Congo.svg" alt="Democratic Republic of the Congo" loading="lazy"/></div>
-      <div class="card"><img src="Republic_of_Congo.svg" alt="Republic of Congo" loading="lazy"/></div>
-      <div class="card"><img src="Colombia.svg" alt="Colombia" loading="lazy"/></div>
-      <div class="card"><img src="Costa_Rica.svg" alt="Costa Rica" loading="lazy"/></div>
-      <div class="card"><img src="Cuba.svg" alt="Cuba" loading="lazy"/></div>
-      <div class="card"><img src="Czech_Republic.svg" alt="Czech Republic" loading="lazy"/></div>
-      <div class="card"><img src="Germany.svg" alt="Germany" loading="lazy"/></div>
-      <div class="card"><img src="Djibouti.svg" alt="Djibouti" loading="lazy"/></div>
-      <div class="card"><img src="Denmark.svg" alt="Denmark" loading="lazy"/></div>
-      <div class="card"><img src="Dominican_Republic.svg" alt="Dominican Republic" loading="lazy"/></div>
-      <div class="card"><img src="Algeria.svg" alt="Algeria" loading="lazy"/></div>
-      <div class="card"><img src="Ecuador.svg" alt="Ecuador" loading="lazy"/></div>
-      <div class="card"><img src="Egypt.svg" alt="Egypt" loading="lazy"/></div>
-      <div class="card"><img src="Eritrea.svg" alt="Eritrea" loading="lazy"/></div>
-      <div class="card"><img src="Estonia.svg" alt="Estonia" loading="lazy"/></div>
-      <div class="card"><img src="Ethiopia.svg" alt="Ethiopia" loading="lazy"/></div>
-      <div class="card"><img src="Finland.svg" alt="Finland" loading="lazy"/></div>
-      <div class="card"><img src="Gabon.svg" alt="Gabon" loading="lazy"/></div>
-      <div class="card"><img src="United_Kingdom.svg" alt="United Kingdom" loading="lazy"/></div>
-      <div class="card"><img src="Georgia.svg" alt="Georgia" loading="lazy"/></div>
-      <div class="card"><img src="Ghana.svg" alt="Ghana" loading="lazy"/></div>
-      <div class="card"><img src="Guinea.svg" alt="Guinea" loading="lazy"/></div>
-      <div class="card"><img src="The_Gambia.svg" alt="The Gambia" loading="lazy"/></div>
-      <div class="card"><img src="Guinea-Bissau.svg" alt="Guinea-Bissau" loading="lazy"/></div>
-      <div class="card"><img src="Equatorial_Guinea.svg" alt="Equatorial Guinea" loading="lazy"/></div>
-      <div class="card"><img src="Greece.svg" alt="Greece" loading="lazy"/></div>
-      <div class="card"><img src="Greenland.svg" alt="Greenland" loading="lazy"/></div>
-      <div class="card"><img src="Guatemala.svg" alt="Guatemala" loading="lazy"/></div>
-      <div class="card"><img src="Guyana.svg" alt="Guyana" loading="lazy"/></div>
-      <div class="card"><img src="Honduras.svg" alt="Honduras" loading="lazy"/></div>
-      <div class="card"><img src="Croatia.svg" alt="Croatia" loading="lazy"/></div>
-      <div class="card"><img src="Haiti.svg" alt="Haiti" loading="lazy"/></div>
-      <div class="card"><img src="Hungary.svg" alt="Hungary" loading="lazy"/></div>
-      <div class="card"><img src="Indonesia.svg" alt="Indonesia" loading="lazy"/></div>
-      <div class="card"><img src="India.svg" alt="India" loading="lazy"/></div>
-      <div class="card"><img src="Ireland.svg" alt="Ireland" loading="lazy"/></div>
-      <div class="card"><img src="Iran.svg" alt="Iran" loading="lazy"/></div>
-      <div class="card"><img src="Iraq.svg" alt="Iraq" loading="lazy"/></div>
-      <div class="card"><img src="Iceland.svg" alt="Iceland" loading="lazy"/></div>
-      <div class="card"><img src="Israel.svg" alt="Israel" loading="lazy"/></div>
-      <div class="card"><img src="Italy.svg" alt="Italy" loading="lazy"/></div>
-      <div class="card"><img src="Jamaica.svg" alt="Jamaica" loading="lazy"/></div>
-      <div class="card"><img src="Jordan.svg" alt="Jordan" loading="lazy"/></div>
-      <div class="card"><img src="Japan.svg" alt="Japan" loading="lazy"/></div>
-      <div class="card"><img src="Kazakhstan.svg" alt="Kazakhstan" loading="lazy"/></div>
-      <div class="card"><img src="Kenya.svg" alt="Kenya" loading="lazy"/></div>
-      <div class="card"><img src="Kyrgyzstan.svg" alt="Kyrgyzstan" loading="lazy"/></div>
-      <div class="card"><img src="Cambodia.svg" alt="Cambodia" loading="lazy"/></div>
-      <div class="card"><img src="Republic_of_Korea.svg" alt="Republic of Korea" loading="lazy"/></div>
-      <div class="card"><img src="Kuwait.svg" alt="Kuwait" loading="lazy"/></div>
-      <div class="card"><img src="Lao_PDR.svg" alt="Lao PDR" loading="lazy"/></div>
-      <div class="card"><img src="Lebanon.svg" alt="Lebanon" loading="lazy"/></div>
-      <div class="card"><img src="Liberia.svg" alt="Liberia" loading="lazy"/></div>
-      <div class="card"><img src="Libya.svg" alt="Libya" loading="lazy"/></div>
-      <div class="card"><img src="Sri_Lanka.svg" alt="Sri Lanka" loading="lazy"/></div>
-      <div class="card"><img src="Lesotho.svg" alt="Lesotho" loading="lazy"/></div>
-      <div class="card"><img src="Lithuania.svg" alt="Lithuania" loading="lazy"/></div>
-      <div class="card"><img src="Luxembourg.svg" alt="Luxembourg" loading="lazy"/></div>
-      <div class="card"><img src="Latvia.svg" alt="Latvia" loading="lazy"/></div>
-      <div class="card"><img src="Morocco.svg" alt="Morocco" loading="lazy"/></div>
-      <div class="card"><img src="Moldova.svg" alt="Moldova" loading="lazy"/></div>
-      <div class="card"><img src="Madagascar.svg" alt="Madagascar" loading="lazy"/></div>
-      <div class="card"><img src="Mexico.svg" alt="Mexico" loading="lazy"/></div>
-      <div class="card"><img src="Macedonia.svg" alt="Macedonia" loading="lazy"/></div>
-      <div class="card"><img src="Mali.svg" alt="Mali" loading="lazy"/></div>
-      <div class="card"><img src="Myanmar.svg" alt="Myanmar" loading="lazy"/></div>
-      <div class="card"><img src="Montenegro.svg" alt="Montenegro" loading="lazy"/></div>
-      <div class="card"><img src="Mongolia.svg" alt="Mongolia" loading="lazy"/></div>
-      <div class="card"><img src="Mozambique.svg" alt="Mozambique" loading="lazy"/></div>
-      <div class="card"><img src="Mauritania.svg" alt="Mauritania" loading="lazy"/></div>
-      <div class="card"><img src="Malawi.svg" alt="Malawi" loading="lazy"/></div>
-      <div class="card"><img src="Malaysia.svg" alt="Malaysia" loading="lazy"/></div>
-      <div class="card"><img src="Namibia.svg" alt="Namibia" loading="lazy"/></div>
-      <div class="card"><img src="Niger.svg" alt="Niger" loading="lazy"/></div>
-      <div class="card"><img src="Nigeria.svg" alt="Nigeria" loading="lazy"/></div>
-      <div class="card"><img src="Nicaragua.svg" alt="Nicaragua" loading="lazy"/></div>
-      <div class="card"><img src="Norway.svg" alt="Norway" loading="lazy"/></div>
-      <div class="card"><img src="Nepal.svg" alt="Nepal" loading="lazy"/></div>
-      <div class="card"><img src="Oman.svg" alt="Oman" loading="lazy"/></div>
-      <div class="card"><img src="Pakistan.svg" alt="Pakistan" loading="lazy"/></div>
-      <div class="card"><img src="Panama.svg" alt="Panama" loading="lazy"/></div>
-      <div class="card"><img src="Peru.svg" alt="Peru" loading="lazy"/></div>
-      <div class="card"><img src="Philippines.svg" alt="Philippines" loading="lazy"/></div>
-      <div class="card"><img src="Papua_New_Guinea.svg" alt="Papua New Guinea" loading="lazy"/></div>
-      <div class="card"><img src="Poland.svg" alt="Poland" loading="lazy"/></div>
-      <div class="card"><img src="Dem_Rep_Korea.svg" alt="Dem. Rep. Korea" loading="lazy"/></div>
-      <div class="card"><img src="Paraguay.svg" alt="Paraguay" loading="lazy"/></div>
-      <div class="card"><img src="Palestine.svg" alt="Palestine" loading="lazy"/></div>
-      <div class="card"><img src="Qatar.svg" alt="Qatar" loading="lazy"/></div>
-      <div class="card"><img src="Romania.svg" alt="Romania" loading="lazy"/></div>
-      <div class="card"><img src="Rwanda.svg" alt="Rwanda" loading="lazy"/></div>
-      <div class="card"><img src="Western_Sahara.svg" alt="Western Sahara" loading="lazy"/></div>
-      <div class="card"><img src="Saudi_Arabia.svg" alt="Saudi Arabia" loading="lazy"/></div>
-      <div class="card"><img src="Sudan.svg" alt="Sudan" loading="lazy"/></div>
-      <div class="card"><img src="South_Sudan.svg" alt="South Sudan" loading="lazy"/></div>
-      <div class="card"><img src="Senegal.svg" alt="Senegal" loading="lazy"/></div>
-      <div class="card"><img src="Sierra_Leone.svg" alt="Sierra Leone" loading="lazy"/></div>
-      <div class="card"><img src="El_Salvador.svg" alt="El Salvador" loading="lazy"/></div>
-      <div class="card"><img src="Serbia.svg" alt="Serbia" loading="lazy"/></div>
-      <div class="card"><img src="Suriname.svg" alt="Suriname" loading="lazy"/></div>
-      <div class="card"><img src="Slovakia.svg" alt="Slovakia" loading="lazy"/></div>
-      <div class="card"><img src="Slovenia.svg" alt="Slovenia" loading="lazy"/></div>
-      <div class="card"><img src="Sweden.svg" alt="Sweden" loading="lazy"/></div>
-      <div class="card"><img src="Swaziland.svg" alt="Swaziland" loading="lazy"/></div>
-      <div class="card"><img src="Syria.svg" alt="Syria" loading="lazy"/></div>
-      <div class="card"><img src="Chad.svg" alt="Chad" loading="lazy"/></div>
-      <div class="card"><img src="Togo.svg" alt="Togo" loading="lazy"/></div>
-      <div class="card"><img src="Thailand.svg" alt="Thailand" loading="lazy"/></div>
-      <div class="card"><img src="Tajikistan.svg" alt="Tajikistan" loading="lazy"/></div>
-      <div class="card"><img src="Turkmenistan.svg" alt="Turkmenistan" loading="lazy"/></div>
-      <div class="card"><img src="Timor-Leste.svg" alt="Timor-Leste" loading="lazy"/></div>
-      <div class="card"><img src="Tunisia.svg" alt="Tunisia" loading="lazy"/></div>
-      <div class="card"><img src="Turkey.svg" alt="Turkey" loading="lazy"/></div>
-      <div class="card"><img src="Taiwan.svg" alt="Taiwan" loading="lazy"/></div>
-      <div class="card"><img src="Tanzania.svg" alt="Tanzania" loading="lazy"/></div>
-      <div class="card"><img src="Uganda.svg" alt="Uganda" loading="lazy"/></div>
-      <div class="card"><img src="Ukraine.svg" alt="Ukraine" loading="lazy"/></div>
-      <div class="card"><img src="Uruguay.svg" alt="Uruguay" loading="lazy"/></div>
-      <div class="card"><img src="Uzbekistan.svg" alt="Uzbekistan" loading="lazy"/></div>
-      <div class="card"><img src="Venezuela.svg" alt="Venezuela" loading="lazy"/></div>
-      <div class="card"><img src="Vietnam.svg" alt="Vietnam" loading="lazy"/></div>
-      <div class="card"><img src="Yemen.svg" alt="Yemen" loading="lazy"/></div>
-      <div class="card"><img src="Zambia.svg" alt="Zambia" loading="lazy"/></div>
-      <div class="card"><img src="Zimbabwe.svg" alt="Zimbabwe" loading="lazy"/></div>
-      <div class="card"><img src="Somalia.svg" alt="Somalia" loading="lazy"/></div>
-      <div class="card"><img src="Kosovo.svg" alt="Kosovo" loading="lazy"/></div>
-      <div class="card"><img src="South_Africa.svg" alt="South Africa" loading="lazy"/></div>
-      <div class="card"><img src="New_Zealand.svg" alt="New Zealand" loading="lazy"/></div>
-      <div class="card"><img src="Chile.svg" alt="Chile" loading="lazy"/></div>
-      <div class="card"><img src="Netherlands.svg" alt="Netherlands" loading="lazy"/></div>
-      <div class="card"><img src="Portugal.svg" alt="Portugal" loading="lazy"/></div>
-      <div class="card"><img src="Russian_Federation.svg" alt="Russian Federation" loading="lazy"/></div>
-      <div class="card"><img src="Spain.svg" alt="Spain" loading="lazy"/></div>
-      <div class="card"><img src="United_States.svg" alt="United States" loading="lazy"/></div>
-      <div class="card"><img src="French_Guiana.svg" alt="French Guiana" loading="lazy"/></div>
-      <div class="card"><img src="Aruba.svg" alt="Aruba" loading="lazy"/></div>
-      <div class="card"><img src="Anguilla.svg" alt="Anguilla" loading="lazy"/></div>
-      <div class="card"><img src="American_Samoa.svg" alt="American Samoa" loading="lazy"/></div>
-      <div class="card"><img src="Antigua_and_Barbuda.svg" alt="Antigua and Barbuda" loading="lazy"/></div>
-      <div class="card"><img src="Bahrain.svg" alt="Bahrain" loading="lazy"/></div>
-      <div class="card"><img src="Bahamas.svg" alt="Bahamas" loading="lazy"/></div>
-      <div class="card"><img src="Saint-Barthlemy.svg" alt="Saint-BarthГ©lemy" loading="lazy"/></div>
-      <div class="card"><img src="Bermuda.svg" alt="Bermuda" loading="lazy"/></div>
-      <div class="card"><img src="Barbados.svg" alt="Barbados" loading="lazy"/></div>
-      <div class="card"><img src="Comoros.svg" alt="Comoros" loading="lazy"/></div>
-      <div class="card"><img src="Cape_Verde.svg" alt="Cape Verde" loading="lazy"/></div>
-      <div class="card"><img src="Curaao.svg" alt="CuraГ§ao" loading="lazy"/></div>
-      <div class="card"><img src="Cayman_Islands.svg" alt="Cayman Islands" loading="lazy"/></div>
-      <div class="card"><img src="Cyprus.svg" alt="Cyprus" loading="lazy"/></div>
-      <div class="card"><img src="Dominica.svg" alt="Dominica" loading="lazy"/></div>
-      <div class="card"><img src="Falkland_Islands.svg" alt="Falkland Islands" loading="lazy"/></div>
-      <div class="card"><img src="Faeroe_Islands.svg" alt="Faeroe Islands" loading="lazy"/></div>
-      <div class="card"><img src="Federated_States_of_Micronesia.svg" alt="Federated States of Micronesia" loading="lazy"/></div>
-      <div class="card"><img src="Grenada.svg" alt="Grenada" loading="lazy"/></div>
-      <div class="card"><img src="Guam.svg" alt="Guam" loading="lazy"/></div>
-      <div class="card"><img src="Saint_Kitts_and_Nevis.svg" alt="Saint Kitts and Nevis" loading="lazy"/></div>
-      <div class="card"><img src="Saint_Lucia.svg" alt="Saint Lucia" loading="lazy"/></div>
-      <div class="card"><img src="Saint-Martin.svg" alt="Saint-Martin" loading="lazy"/></div>
-      <div class="card"><img src="Maldives.svg" alt="Maldives" loading="lazy"/></div>
-      <div class="card"><img src="Marshall_Islands.svg" alt="Marshall Islands" loading="lazy"/></div>
-      <div class="card"><img src="Malta.svg" alt="Malta" loading="lazy"/></div>
-      <div class="card"><img src="Northern_Mariana_Islands.svg" alt="Northern Mariana Islands" loading="lazy"/></div>
-      <div class="card"><img src="Montserrat.svg" alt="Montserrat" loading="lazy"/></div>
-      <div class="card"><img src="Mauritius.svg" alt="Mauritius" loading="lazy"/></div>
-      <div class="card"><img src="New_Caledonia.svg" alt="New Caledonia" loading="lazy"/></div>
-      <div class="card"><img src="Nauru.svg" alt="Nauru" loading="lazy"/></div>
-      <div class="card"><img src="Palau.svg" alt="Palau" loading="lazy"/></div>
-      <div class="card"><img src="Puerto_Rico.svg" alt="Puerto Rico" loading="lazy"/></div>
-      <div class="card"><img src="French_Polynesia.svg" alt="French Polynesia" loading="lazy"/></div>
-      <div class="card"><img src="Solomon_Islands.svg" alt="Solomon Islands" loading="lazy"/></div>
-      <div class="card"><img src="Sint_Maarten.svg" alt="Sint Maarten" loading="lazy"/></div>
-      <div class="card"><img src="Tuvalu.svg" alt="Tuvalu" loading="lazy"/></div>
-      <div class="card"><img src="Saint_Vincent_and_the_Grenadines.svg" alt="Saint Vincent and the Grenadines" loading="lazy"/></div>
-      <div class="card"><img src="British_Virgin_Islands.svg" alt="British Virgin Islands" loading="lazy"/></div>
-      <div class="card"><img src="Martinique.svg" alt="Martinique" loading="lazy"/></div>
-      <div class="card"><img src="Mayotte.svg" alt="Mayotte" loading="lazy"/></div>
-      <div class="card"><img src="Reunion.svg" alt="Reunion" loading="lazy"/></div>
+<div class="search-container">
+  <input type="text" id="search" placeholder="Search for a country..." autocomplete="off">
 </div>
+<div class="grid" id="countryGrid">
+      <div class="card" data-name="Afghanistan"><img src="Afghanistan.svg" alt="Afghanistan" loading="lazy"/><span>Afghanistan</span></div>
+      <div class="card" data-name="Angola"><img src="Angola.svg" alt="Angola" loading="lazy"/><span>Angola</span></div>
+      <div class="card" data-name="Albania"><img src="Albania.svg" alt="Albania" loading="lazy"/><span>Albania</span></div>
+      <div class="card" data-name="United_Arab_Emirates"><img src="United_Arab_Emirates.svg" alt="United Arab Emirates" loading="lazy"/><span>United Arab Emirates</span></div>
+      <div class="card" data-name="AR"><img src="AR.svg" alt="AR" loading="lazy"/><span>AR</span></div>
+      <div class="card" data-name="Armenia"><img src="Armenia.svg" alt="Armenia" loading="lazy"/><span>Armenia</span></div>
+      <div class="card" data-name="Australia"><img src="Australia.svg" alt="Australia" loading="lazy"/><span>Australia</span></div>
+      <div class="card" data-name="Austria"><img src="Austria.svg" alt="Austria" loading="lazy"/><span>Austria</span></div>
+      <div class="card" data-name="Azerbaijan"><img src="Azerbaijan.svg" alt="Azerbaijan" loading="lazy"/><span>Azerbaijan</span></div>
+      <div class="card" data-name="Burundi"><img src="Burundi.svg" alt="Burundi" loading="lazy"/><span>Burundi</span></div>
+      <div class="card" data-name="Belgium"><img src="Belgium.svg" alt="Belgium" loading="lazy"/><span>Belgium</span></div>
+      <div class="card" data-name="Benin"><img src="Benin.svg" alt="Benin" loading="lazy"/><span>Benin</span></div>
+      <div class="card" data-name="Burkina_Faso"><img src="Burkina_Faso.svg" alt="Burkina Faso" loading="lazy"/><span>Burkina Faso</span></div>
+      <div class="card" data-name="Bangladesh"><img src="Bangladesh.svg" alt="Bangladesh" loading="lazy"/><span>Bangladesh</span></div>
+      <div class="card" data-name="Bulgaria"><img src="Bulgaria.svg" alt="Bulgaria" loading="lazy"/><span>Bulgaria</span></div>
+      <div class="card" data-name="Bosnia_and_Herzegovina"><img src="Bosnia_and_Herzegovina.svg" alt="Bosnia and Herzegovina" loading="lazy"/><span>Bosnia and Herzegovina</span></div>
+      <div class="card" data-name="Belarus"><img src="Belarus.svg" alt="Belarus" loading="lazy"/><span>Belarus</span></div>
+      <div class="card" data-name="Belize"><img src="Belize.svg" alt="Belize" loading="lazy"/><span>Belize</span></div>
+      <div class="card" data-name="Bolivia"><img src="Bolivia.svg" alt="Bolivia" loading="lazy"/><span>Bolivia</span></div>
+      <div class="card" data-name="Brazil"><img src="Brazil.svg" alt="Brazil" loading="lazy"/><span>Brazil</span></div>
+      <div class="card" data-name="Brunei_Darussalam"><img src="Brunei_Darussalam.svg" alt="Brunei Darussalam" loading="lazy"/><span>Brunei Darussalam</span></div>
+      <div class="card" data-name="Bhutan"><img src="Bhutan.svg" alt="Bhutan" loading="lazy"/><span>Bhutan</span></div>
+      <div class="card" data-name="Botswana"><img src="Botswana.svg" alt="Botswana" loading="lazy"/><span>Botswana</span></div>
+      <div class="card" data-name="Central_African_Republic"><img src="Central_African_Republic.svg" alt="Central African Republic" loading="lazy"/><span>Central African Republic</span></div>
+      <div class="card" data-name="Canada"><img src="Canada.svg" alt="Canada" loading="lazy"/><span>Canada</span></div>
+      <div class="card" data-name="Switzerland"><img src="Switzerland.svg" alt="Switzerland" loading="lazy"/><span>Switzerland</span></div>
+      <div class="card" data-name="China"><img src="China.svg" alt="China" loading="lazy"/><span>China</span></div>
+      <div class="card" data-name="Cte_dIvoire"><img src="Cte_dIvoire.svg" alt="Cte dIvoire" loading="lazy"/><span>Cte dIvoire</span></div>
+      <div class="card" data-name="Cameroon"><img src="Cameroon.svg" alt="Cameroon" loading="lazy"/><span>Cameroon</span></div>
+      <div class="card" data-name="Democratic_Republic_of_the_Congo"><img src="Democratic_Republic_of_the_Congo.svg" alt="Democratic Republic of the Congo" loading="lazy"/><span>Democratic Republic of the Congo</span></div>
+      <div class="card" data-name="Republic_of_Congo"><img src="Republic_of_Congo.svg" alt="Republic of Congo" loading="lazy"/><span>Republic of Congo</span></div>
+      <div class="card" data-name="Colombia"><img src="Colombia.svg" alt="Colombia" loading="lazy"/><span>Colombia</span></div>
+      <div class="card" data-name="Costa_Rica"><img src="Costa_Rica.svg" alt="Costa Rica" loading="lazy"/><span>Costa Rica</span></div>
+      <div class="card" data-name="Cuba"><img src="Cuba.svg" alt="Cuba" loading="lazy"/><span>Cuba</span></div>
+      <div class="card" data-name="Czech_Republic"><img src="Czech_Republic.svg" alt="Czech Republic" loading="lazy"/><span>Czech Republic</span></div>
+      <div class="card" data-name="Germany"><img src="Germany.svg" alt="Germany" loading="lazy"/><span>Germany</span></div>
+      <div class="card" data-name="Djibouti"><img src="Djibouti.svg" alt="Djibouti" loading="lazy"/><span>Djibouti</span></div>
+      <div class="card" data-name="Denmark"><img src="Denmark.svg" alt="Denmark" loading="lazy"/><span>Denmark</span></div>
+      <div class="card" data-name="Dominican_Republic"><img src="Dominican_Republic.svg" alt="Dominican Republic" loading="lazy"/><span>Dominican Republic</span></div>
+      <div class="card" data-name="Algeria"><img src="Algeria.svg" alt="Algeria" loading="lazy"/><span>Algeria</span></div>
+      <div class="card" data-name="Ecuador"><img src="Ecuador.svg" alt="Ecuador" loading="lazy"/><span>Ecuador</span></div>
+      <div class="card" data-name="Egypt"><img src="Egypt.svg" alt="Egypt" loading="lazy"/><span>Egypt</span></div>
+      <div class="card" data-name="Eritrea"><img src="Eritrea.svg" alt="Eritrea" loading="lazy"/><span>Eritrea</span></div>
+      <div class="card" data-name="Estonia"><img src="Estonia.svg" alt="Estonia" loading="lazy"/><span>Estonia</span></div>
+      <div class="card" data-name="Ethiopia"><img src="Ethiopia.svg" alt="Ethiopia" loading="lazy"/><span>Ethiopia</span></div>
+      <div class="card" data-name="Finland"><img src="Finland.svg" alt="Finland" loading="lazy"/><span>Finland</span></div>
+      <div class="card" data-name="Gabon"><img src="Gabon.svg" alt="Gabon" loading="lazy"/><span>Gabon</span></div>
+      <div class="card" data-name="United_Kingdom"><img src="United_Kingdom.svg" alt="United Kingdom" loading="lazy"/><span>United Kingdom</span></div>
+      <div class="card" data-name="Georgia"><img src="Georgia.svg" alt="Georgia" loading="lazy"/><span>Georgia</span></div>
+      <div class="card" data-name="Ghana"><img src="Ghana.svg" alt="Ghana" loading="lazy"/><span>Ghana</span></div>
+      <div class="card" data-name="Guinea"><img src="Guinea.svg" alt="Guinea" loading="lazy"/><span>Guinea</span></div>
+      <div class="card" data-name="The_Gambia"><img src="The_Gambia.svg" alt="The Gambia" loading="lazy"/><span>The Gambia</span></div>
+      <div class="card" data-name="Guinea-Bissau"><img src="Guinea-Bissau.svg" alt="Guinea-Bissau" loading="lazy"/><span>Guinea-Bissau</span></div>
+      <div class="card" data-name="Equatorial_Guinea"><img src="Equatorial_Guinea.svg" alt="Equatorial Guinea" loading="lazy"/><span>Equatorial Guinea</span></div>
+      <div class="card" data-name="Greece"><img src="Greece.svg" alt="Greece" loading="lazy"/><span>Greece</span></div>
+      <div class="card" data-name="Greenland"><img src="Greenland.svg" alt="Greenland" loading="lazy"/><span>Greenland</span></div>
+      <div class="card" data-name="Guatemala"><img src="Guatemala.svg" alt="Guatemala" loading="lazy"/><span>Guatemala</span></div>
+      <div class="card" data-name="Guyana"><img src="Guyana.svg" alt="Guyana" loading="lazy"/><span>Guyana</span></div>
+      <div class="card" data-name="Honduras"><img src="Honduras.svg" alt="Honduras" loading="lazy"/><span>Honduras</span></div>
+      <div class="card" data-name="Croatia"><img src="Croatia.svg" alt="Croatia" loading="lazy"/><span>Croatia</span></div>
+      <div class="card" data-name="Haiti"><img src="Haiti.svg" alt="Haiti" loading="lazy"/><span>Haiti</span></div>
+      <div class="card" data-name="Hungary"><img src="Hungary.svg" alt="Hungary" loading="lazy"/><span>Hungary</span></div>
+      <div class="card" data-name="Indonesia"><img src="Indonesia.svg" alt="Indonesia" loading="lazy"/><span>Indonesia</span></div>
+      <div class="card" data-name="India"><img src="India.svg" alt="India" loading="lazy"/><span>India</span></div>
+      <div class="card" data-name="Ireland"><img src="Ireland.svg" alt="Ireland" loading="lazy"/><span>Ireland</span></div>
+      <div class="card" data-name="Iran"><img src="Iran.svg" alt="Iran" loading="lazy"/><span>Iran</span></div>
+      <div class="card" data-name="Iraq"><img src="Iraq.svg" alt="Iraq" loading="lazy"/><span>Iraq</span></div>
+      <div class="card" data-name="Iceland"><img src="Iceland.svg" alt="Iceland" loading="lazy"/><span>Iceland</span></div>
+      <div class="card" data-name="Israel"><img src="Israel.svg" alt="Israel" loading="lazy"/><span>Israel</span></div>
+      <div class="card" data-name="Italy"><img src="Italy.svg" alt="Italy" loading="lazy"/><span>Italy</span></div>
+      <div class="card" data-name="Jamaica"><img src="Jamaica.svg" alt="Jamaica" loading="lazy"/><span>Jamaica</span></div>
+      <div class="card" data-name="Jordan"><img src="Jordan.svg" alt="Jordan" loading="lazy"/><span>Jordan</span></div>
+      <div class="card" data-name="Japan"><img src="Japan.svg" alt="Japan" loading="lazy"/><span>Japan</span></div>
+      <div class="card" data-name="Kazakhstan"><img src="Kazakhstan.svg" alt="Kazakhstan" loading="lazy"/><span>Kazakhstan</span></div>
+      <div class="card" data-name="Kenya"><img src="Kenya.svg" alt="Kenya" loading="lazy"/><span>Kenya</span></div>
+      <div class="card" data-name="Kyrgyzstan"><img src="Kyrgyzstan.svg" alt="Kyrgyzstan" loading="lazy"/><span>Kyrgyzstan</span></div>
+      <div class="card" data-name="Cambodia"><img src="Cambodia.svg" alt="Cambodia" loading="lazy"/><span>Cambodia</span></div>
+      <div class="card" data-name="Republic_of_Korea"><img src="Republic_of_Korea.svg" alt="Republic of Korea" loading="lazy"/><span>Republic of Korea</span></div>
+      <div class="card" data-name="Kuwait"><img src="Kuwait.svg" alt="Kuwait" loading="lazy"/><span>Kuwait</span></div>
+      <div class="card" data-name="Lao_PDR"><img src="Lao_PDR.svg" alt="Lao PDR" loading="lazy"/><span>Lao PDR</span></div>
+      <div class="card" data-name="Lebanon"><img src="Lebanon.svg" alt="Lebanon" loading="lazy"/><span>Lebanon</span></div>
+      <div class="card" data-name="Liberia"><img src="Liberia.svg" alt="Liberia" loading="lazy"/><span>Liberia</span></div>
+      <div class="card" data-name="Libya"><img src="Libya.svg" alt="Libya" loading="lazy"/><span>Libya</span></div>
+      <div class="card" data-name="Sri_Lanka"><img src="Sri_Lanka.svg" alt="Sri Lanka" loading="lazy"/><span>Sri Lanka</span></div>
+      <div class="card" data-name="Lesotho"><img src="Lesotho.svg" alt="Lesotho" loading="lazy"/><span>Lesotho</span></div>
+      <div class="card" data-name="Lithuania"><img src="Lithuania.svg" alt="Lithuania" loading="lazy"/><span>Lithuania</span></div>
+      <div class="card" data-name="Luxembourg"><img src="Luxembourg.svg" alt="Luxembourg" loading="lazy"/><span>Luxembourg</span></div>
+      <div class="card" data-name="Latvia"><img src="Latvia.svg" alt="Latvia" loading="lazy"/><span>Latvia</span></div>
+      <div class="card" data-name="Morocco"><img src="Morocco.svg" alt="Morocco" loading="lazy"/><span>Morocco</span></div>
+      <div class="card" data-name="Moldova"><img src="Moldova.svg" alt="Moldova" loading="lazy"/><span>Moldova</span></div>
+      <div class="card" data-name="Madagascar"><img src="Madagascar.svg" alt="Madagascar" loading="lazy"/><span>Madagascar</span></div>
+      <div class="card" data-name="Mexico"><img src="Mexico.svg" alt="Mexico" loading="lazy"/><span>Mexico</span></div>
+      <div class="card" data-name="Macedonia"><img src="Macedonia.svg" alt="Macedonia" loading="lazy"/><span>Macedonia</span></div>
+      <div class="card" data-name="Mali"><img src="Mali.svg" alt="Mali" loading="lazy"/><span>Mali</span></div>
+      <div class="card" data-name="Myanmar"><img src="Myanmar.svg" alt="Myanmar" loading="lazy"/><span>Myanmar</span></div>
+      <div class="card" data-name="Montenegro"><img src="Montenegro.svg" alt="Montenegro" loading="lazy"/><span>Montenegro</span></div>
+      <div class="card" data-name="Mongolia"><img src="Mongolia.svg" alt="Mongolia" loading="lazy"/><span>Mongolia</span></div>
+      <div class="card" data-name="Mozambique"><img src="Mozambique.svg" alt="Mozambique" loading="lazy"/><span>Mozambique</span></div>
+      <div class="card" data-name="Mauritania"><img src="Mauritania.svg" alt="Mauritania" loading="lazy"/><span>Mauritania</span></div>
+      <div class="card" data-name="Malawi"><img src="Malawi.svg" alt="Malawi" loading="lazy"/><span>Malawi</span></div>
+      <div class="card" data-name="Malaysia"><img src="Malaysia.svg" alt="Malaysia" loading="lazy"/><span>Malaysia</span></div>
+      <div class="card" data-name="Namibia"><img src="Namibia.svg" alt="Namibia" loading="lazy"/><span>Namibia</span></div>
+      <div class="card" data-name="Niger"><img src="Niger.svg" alt="Niger" loading="lazy"/><span>Niger</span></div>
+      <div class="card" data-name="Nigeria"><img src="Nigeria.svg" alt="Nigeria" loading="lazy"/><span>Nigeria</span></div>
+      <div class="card" data-name="Nicaragua"><img src="Nicaragua.svg" alt="Nicaragua" loading="lazy"/><span>Nicaragua</span></div>
+      <div class="card" data-name="Norway"><img src="Norway.svg" alt="Norway" loading="lazy"/><span>Norway</span></div>
+      <div class="card" data-name="Nepal"><img src="Nepal.svg" alt="Nepal" loading="lazy"/><span>Nepal</span></div>
+      <div class="card" data-name="Oman"><img src="Oman.svg" alt="Oman" loading="lazy"/><span>Oman</span></div>
+      <div class="card" data-name="Pakistan"><img src="Pakistan.svg" alt="Pakistan" loading="lazy"/><span>Pakistan</span></div>
+      <div class="card" data-name="Panama"><img src="Panama.svg" alt="Panama" loading="lazy"/><span>Panama</span></div>
+      <div class="card" data-name="Peru"><img src="Peru.svg" alt="Peru" loading="lazy"/><span>Peru</span></div>
+      <div class="card" data-name="Philippines"><img src="Philippines.svg" alt="Philippines" loading="lazy"/><span>Philippines</span></div>
+      <div class="card" data-name="Papua_New_Guinea"><img src="Papua_New_Guinea.svg" alt="Papua New Guinea" loading="lazy"/><span>Papua New Guinea</span></div>
+      <div class="card" data-name="Poland"><img src="Poland.svg" alt="Poland" loading="lazy"/><span>Poland</span></div>
+      <div class="card" data-name="Dem_Rep_Korea"><img src="Dem_Rep_Korea.svg" alt="Dem Rep Korea" loading="lazy"/><span>Dem Rep Korea</span></div>
+      <div class="card" data-name="Paraguay"><img src="Paraguay.svg" alt="Paraguay" loading="lazy"/><span>Paraguay</span></div>
+      <div class="card" data-name="Palestine"><img src="Palestine.svg" alt="Palestine" loading="lazy"/><span>Palestine</span></div>
+      <div class="card" data-name="Qatar"><img src="Qatar.svg" alt="Qatar" loading="lazy"/><span>Qatar</span></div>
+      <div class="card" data-name="Romania"><img src="Romania.svg" alt="Romania" loading="lazy"/><span>Romania</span></div>
+      <div class="card" data-name="Rwanda"><img src="Rwanda.svg" alt="Rwanda" loading="lazy"/><span>Rwanda</span></div>
+      <div class="card" data-name="Western_Sahara"><img src="Western_Sahara.svg" alt="Western Sahara" loading="lazy"/><span>Western Sahara</span></div>
+      <div class="card" data-name="Saudi_Arabia"><img src="Saudi_Arabia.svg" alt="Saudi Arabia" loading="lazy"/><span>Saudi Arabia</span></div>
+      <div class="card" data-name="Sudan"><img src="Sudan.svg" alt="Sudan" loading="lazy"/><span>Sudan</span></div>
+      <div class="card" data-name="South_Sudan"><img src="South_Sudan.svg" alt="South Sudan" loading="lazy"/><span>South Sudan</span></div>
+      <div class="card" data-name="Senegal"><img src="Senegal.svg" alt="Senegal" loading="lazy"/><span>Senegal</span></div>
+      <div class="card" data-name="Sierra_Leone"><img src="Sierra_Leone.svg" alt="Sierra Leone" loading="lazy"/><span>Sierra Leone</span></div>
+      <div class="card" data-name="El_Salvador"><img src="El_Salvador.svg" alt="El Salvador" loading="lazy"/><span>El Salvador</span></div>
+      <div class="card" data-name="Serbia"><img src="Serbia.svg" alt="Serbia" loading="lazy"/><span>Serbia</span></div>
+      <div class="card" data-name="Suriname"><img src="Suriname.svg" alt="Suriname" loading="lazy"/><span>Suriname</span></div>
+      <div class="card" data-name="Slovakia"><img src="Slovakia.svg" alt="Slovakia" loading="lazy"/><span>Slovakia</span></div>
+      <div class="card" data-name="Slovenia"><img src="Slovenia.svg" alt="Slovenia" loading="lazy"/><span>Slovenia</span></div>
+      <div class="card" data-name="Sweden"><img src="Sweden.svg" alt="Sweden" loading="lazy"/><span>Sweden</span></div>
+      <div class="card" data-name="Swaziland"><img src="Swaziland.svg" alt="Swaziland" loading="lazy"/><span>Swaziland</span></div>
+      <div class="card" data-name="Syria"><img src="Syria.svg" alt="Syria" loading="lazy"/><span>Syria</span></div>
+      <div class="card" data-name="Chad"><img src="Chad.svg" alt="Chad" loading="lazy"/><span>Chad</span></div>
+      <div class="card" data-name="Togo"><img src="Togo.svg" alt="Togo" loading="lazy"/><span>Togo</span></div>
+      <div class="card" data-name="Thailand"><img src="Thailand.svg" alt="Thailand" loading="lazy"/><span>Thailand</span></div>
+      <div class="card" data-name="Tajikistan"><img src="Tajikistan.svg" alt="Tajikistan" loading="lazy"/><span>Tajikistan</span></div>
+      <div class="card" data-name="Turkmenistan"><img src="Turkmenistan.svg" alt="Turkmenistan" loading="lazy"/><span>Turkmenistan</span></div>
+      <div class="card" data-name="Timor-Leste"><img src="Timor-Leste.svg" alt="Timor-Leste" loading="lazy"/><span>Timor-Leste</span></div>
+      <div class="card" data-name="Tunisia"><img src="Tunisia.svg" alt="Tunisia" loading="lazy"/><span>Tunisia</span></div>
+      <div class="card" data-name="Turkey"><img src="Turkey.svg" alt="Turkey" loading="lazy"/><span>Turkey</span></div>
+      <div class="card" data-name="Taiwan"><img src="Taiwan.svg" alt="Taiwan" loading="lazy"/><span>Taiwan</span></div>
+      <div class="card" data-name="Tanzania"><img src="Tanzania.svg" alt="Tanzania" loading="lazy"/><span>Tanzania</span></div>
+      <div class="card" data-name="Uganda"><img src="Uganda.svg" alt="Uganda" loading="lazy"/><span>Uganda</span></div>
+      <div class="card" data-name="Ukraine"><img src="Ukraine.svg" alt="Ukraine" loading="lazy"/><span>Ukraine</span></div>
+      <div class="card" data-name="Uruguay"><img src="Uruguay.svg" alt="Uruguay" loading="lazy"/><span>Uruguay</span></div>
+      <div class="card" data-name="Uzbekistan"><img src="Uzbekistan.svg" alt="Uzbekistan" loading="lazy"/><span>Uzbekistan</span></div>
+      <div class="card" data-name="Venezuela"><img src="Venezuela.svg" alt="Venezuela" loading="lazy"/><span>Venezuela</span></div>
+      <div class="card" data-name="Vietnam"><img src="Vietnam.svg" alt="Vietnam" loading="lazy"/><span>Vietnam</span></div>
+      <div class="card" data-name="Yemen"><img src="Yemen.svg" alt="Yemen" loading="lazy"/><span>Yemen</span></div>
+      <div class="card" data-name="Zambia"><img src="Zambia.svg" alt="Zambia" loading="lazy"/><span>Zambia</span></div>
+      <div class="card" data-name="Zimbabwe"><img src="Zimbabwe.svg" alt="Zimbabwe" loading="lazy"/><span>Zimbabwe</span></div>
+      <div class="card" data-name="Somalia"><img src="Somalia.svg" alt="Somalia" loading="lazy"/><span>Somalia</span></div>
+      <div class="card" data-name="Kosovo"><img src="Kosovo.svg" alt="Kosovo" loading="lazy"/><span>Kosovo</span></div>
+      <div class="card" data-name="South_Africa"><img src="South_Africa.svg" alt="South Africa" loading="lazy"/><span>South Africa</span></div>
+      <div class="card" data-name="New_Zealand"><img src="New_Zealand.svg" alt="New Zealand" loading="lazy"/><span>New Zealand</span></div>
+      <div class="card" data-name="Chile"><img src="Chile.svg" alt="Chile" loading="lazy"/><span>Chile</span></div>
+      <div class="card" data-name="Netherlands"><img src="Netherlands.svg" alt="Netherlands" loading="lazy"/><span>Netherlands</span></div>
+      <div class="card" data-name="Portugal"><img src="Portugal.svg" alt="Portugal" loading="lazy"/><span>Portugal</span></div>
+      <div class="card" data-name="Russian_Federation"><img src="Russian_Federation.svg" alt="Russian Federation" loading="lazy"/><span>Russian Federation</span></div>
+      <div class="card" data-name="Spain"><img src="Spain.svg" alt="Spain" loading="lazy"/><span>Spain</span></div>
+      <div class="card" data-name="United_States"><img src="United_States.svg" alt="United States" loading="lazy"/><span>United States</span></div>
+      <div class="card" data-name="French_Guiana"><img src="French_Guiana.svg" alt="French Guiana" loading="lazy"/><span>French Guiana</span></div>
+      <div class="card" data-name="Aruba"><img src="Aruba.svg" alt="Aruba" loading="lazy"/><span>Aruba</span></div>
+      <div class="card" data-name="Anguilla"><img src="Anguilla.svg" alt="Anguilla" loading="lazy"/><span>Anguilla</span></div>
+      <div class="card" data-name="American_Samoa"><img src="American_Samoa.svg" alt="American Samoa" loading="lazy"/><span>American Samoa</span></div>
+      <div class="card" data-name="Antigua_and_Barbuda"><img src="Antigua_and_Barbuda.svg" alt="Antigua and Barbuda" loading="lazy"/><span>Antigua and Barbuda</span></div>
+      <div class="card" data-name="Bahrain"><img src="Bahrain.svg" alt="Bahrain" loading="lazy"/><span>Bahrain</span></div>
+      <div class="card" data-name="Bahamas"><img src="Bahamas.svg" alt="Bahamas" loading="lazy"/><span>Bahamas</span></div>
+      <div class="card" data-name="Saint-Barthlemy"><img src="Saint-Barthlemy.svg" alt="Saint-Barthlemy" loading="lazy"/><span>Saint-Barthlemy</span></div>
+      <div class="card" data-name="Bermuda"><img src="Bermuda.svg" alt="Bermuda" loading="lazy"/><span>Bermuda</span></div>
+      <div class="card" data-name="Barbados"><img src="Barbados.svg" alt="Barbados" loading="lazy"/><span>Barbados</span></div>
+      <div class="card" data-name="Comoros"><img src="Comoros.svg" alt="Comoros" loading="lazy"/><span>Comoros</span></div>
+      <div class="card" data-name="Cape_Verde"><img src="Cape_Verde.svg" alt="Cape Verde" loading="lazy"/><span>Cape Verde</span></div>
+      <div class="card" data-name="Curaao"><img src="Curaao.svg" alt="Curaao" loading="lazy"/><span>Curaao</span></div>
+      <div class="card" data-name="Cayman_Islands"><img src="Cayman_Islands.svg" alt="Cayman Islands" loading="lazy"/><span>Cayman Islands</span></div>
+      <div class="card" data-name="Cyprus"><img src="Cyprus.svg" alt="Cyprus" loading="lazy"/><span>Cyprus</span></div>
+      <div class="card" data-name="Dominica"><img src="Dominica.svg" alt="Dominica" loading="lazy"/><span>Dominica</span></div>
+      <div class="card" data-name="Falkland_Islands"><img src="Falkland_Islands.svg" alt="Falkland Islands" loading="lazy"/><span>Falkland Islands</span></div>
+      <div class="card" data-name="Faeroe_Islands"><img src="Faeroe_Islands.svg" alt="Faeroe Islands" loading="lazy"/><span>Faeroe Islands</span></div>
+      <div class="card" data-name="Federated_States_of_Micronesia"><img src="Federated_States_of_Micronesia.svg" alt="Federated States of Micronesia" loading="lazy"/><span>Federated States of Micronesia</span></div>
+      <div class="card" data-name="Grenada"><img src="Grenada.svg" alt="Grenada" loading="lazy"/><span>Grenada</span></div>
+      <div class="card" data-name="Guam"><img src="Guam.svg" alt="Guam" loading="lazy"/><span>Guam</span></div>
+      <div class="card" data-name="Saint_Kitts_and_Nevis"><img src="Saint_Kitts_and_Nevis.svg" alt="Saint Kitts and Nevis" loading="lazy"/><span>Saint Kitts and Nevis</span></div>
+      <div class="card" data-name="Saint_Lucia"><img src="Saint_Lucia.svg" alt="Saint Lucia" loading="lazy"/><span>Saint Lucia</span></div>
+      <div class="card" data-name="Saint-Martin"><img src="Saint-Martin.svg" alt="Saint-Martin" loading="lazy"/><span>Saint-Martin</span></div>
+      <div class="card" data-name="Maldives"><img src="Maldives.svg" alt="Maldives" loading="lazy"/><span>Maldives</span></div>
+      <div class="card" data-name="Marshall_Islands"><img src="Marshall_Islands.svg" alt="Marshall Islands" loading="lazy"/><span>Marshall Islands</span></div>
+      <div class="card" data-name="Malta"><img src="Malta.svg" alt="Malta" loading="lazy"/><span>Malta</span></div>
+      <div class="card" data-name="Northern_Mariana_Islands"><img src="Northern_Mariana_Islands.svg" alt="Northern Mariana Islands" loading="lazy"/><span>Northern Mariana Islands</span></div>
+      <div class="card" data-name="Montserrat"><img src="Montserrat.svg" alt="Montserrat" loading="lazy"/><span>Montserrat</span></div>
+      <div class="card" data-name="Mauritius"><img src="Mauritius.svg" alt="Mauritius" loading="lazy"/><span>Mauritius</span></div>
+      <div class="card" data-name="New_Caledonia"><img src="New_Caledonia.svg" alt="New Caledonia" loading="lazy"/><span>New Caledonia</span></div>
+      <div class="card" data-name="Nauru"><img src="Nauru.svg" alt="Nauru" loading="lazy"/><span>Nauru</span></div>
+      <div class="card" data-name="Palau"><img src="Palau.svg" alt="Palau" loading="lazy"/><span>Palau</span></div>
+      <div class="card" data-name="Puerto_Rico"><img src="Puerto_Rico.svg" alt="Puerto Rico" loading="lazy"/><span>Puerto Rico</span></div>
+      <div class="card" data-name="French_Polynesia"><img src="French_Polynesia.svg" alt="French Polynesia" loading="lazy"/><span>French Polynesia</span></div>
+      <div class="card" data-name="Solomon_Islands"><img src="Solomon_Islands.svg" alt="Solomon Islands" loading="lazy"/><span>Solomon Islands</span></div>
+      <div class="card" data-name="Sint_Maarten"><img src="Sint_Maarten.svg" alt="Sint Maarten" loading="lazy"/><span>Sint Maarten</span></div>
+      <div class="card" data-name="Tuvalu"><img src="Tuvalu.svg" alt="Tuvalu" loading="lazy"/><span>Tuvalu</span></div>
+      <div class="card" data-name="Saint_Vincent_and_the_Grenadines"><img src="Saint_Vincent_and_the_Grenadines.svg" alt="Saint Vincent and the Grenadines" loading="lazy"/><span>Saint Vincent and the Grenadines</span></div>
+      <div class="card" data-name="British_Virgin_Islands"><img src="British_Virgin_Islands.svg" alt="British Virgin Islands" loading="lazy"/><span>British Virgin Islands</span></div>
+      <div class="card" data-name="Martinique"><img src="Martinique.svg" alt="Martinique" loading="lazy"/><span>Martinique</span></div>
+      <div class="card" data-name="Mayotte"><img src="Mayotte.svg" alt="Mayotte" loading="lazy"/><span>Mayotte</span></div>
+      <div class="card" data-name="Reunion"><img src="Reunion.svg" alt="Reunion" loading="lazy"/><span>Reunion</span></div>
+</div>
+<script>
+  const search = document.getElementById('search');
+  const cards = document.querySelectorAll('.card');
+
+  search.addEventListener('input', (e) => {
+    const term = e.target.value.toLowerCase();
+    cards.forEach(card => {
+      const name = card.getAttribute('data-name').toLowerCase().replace(/_/g, ' ');
+      if (name.includes(term)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+</script>
 </body></html>
